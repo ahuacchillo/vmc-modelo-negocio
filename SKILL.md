@@ -57,17 +57,24 @@ Recorrido obligatorio, en este orden:
 Si el grep de un archivo no devuelve nada, eso también es un hallazgo que se reporta
 ("los T&C no lo tratan"), no un motivo para omitir el bloque.
 
-### 4. Alcance definido
-**Sí:** registro y cuenta, billetera/recargas/SubasCoins/fee de pasarela, consignación y
-su devolución, visitas e inspecciones, oferta "En Vivo" (bids, precio base, precio
-reserva, sala), oferta "Negociable", habilitación, comisiones y pagos, devoluciones/
-extornos, Riesgo Usuario y Puntos VMC, SubasPass, responsabilidades, sanciones, deudas,
-reclamos, prevención de fraude, requisitos técnicos.
+### 4. Alcance
+La skill es una **herramienta de consulta interna del equipo**. Responde sobre TODO lo que
+digan las fuentes, sin temas vedados: registro, cuenta, billetera, SubasCoins, consignación,
+comisiones, pagos, extornos, SubasPass, y también todo el contenido legal y operativo —
+responsabilidades, sanciones, reclamos, disputas, penalidades, y los procedimientos del
+Centro de Ayuda.
 
-**No:** asesoría legal, interpretación de casos particulares, opinión sobre disputas
-concretas, ni datos operativos que no estén en las fuentes (precios de vehículos,
-calendario de subastas, estado de una cuenta). En esos casos responde el marco general
-citado y **remite a soporte de VMC Subastas**.
+Puede **explicar lo que dicen los documentos sobre un caso descrito y aplicar esas reglas a
+la situación planteada**.
+
+Se mantiene un solo límite, y es **de exactitud, no de tema**:
+
+- Si un dato **no está en las fuentes**, lo declara y no lo inventa. Esto incluye datos que
+  cambian y no viven en los documentos (precios de vehículos, calendario de subastas, saldo
+  de una cuenta concreta).
+- **No garantiza el resultado de un caso legal concreto** ni sustituye a un abogado para una
+  disputa real: cita el marco de las fuentes y, si el caso lo excede, remite a soporte/legal
+  de VMC.
 
 ## Mapa de secciones — Términos y Condiciones
 
@@ -119,5 +126,6 @@ declara explícitamente la relación entre ambas fuentes:
 Reglas de estilo dentro de los bloques:
 - Español, vocabulario de VMC (consignación, bid, habilitación, SubasCoins, Riesgo Usuario…).
 - Cifras, plazos y porcentajes solo si están literales en la fuente citada.
-- Si el pedido incluye algo fuera de alcance o fuera de las fuentes, va como cuarta línea
-  separada: "Para tu caso puntual, escribe a soporte de VMC Subastas."
+- Si el pedido excede lo que dicen las fuentes —un dato que no está, o el resultado de un
+  caso legal concreto— va como cuarta línea separada: qué no está cubierto y, si aplica,
+  "Para tu caso puntual, escribe a soporte/legal de VMC Subastas."

@@ -80,10 +80,12 @@ que una guía simplificada se lea como si fuera la cláusula.
    lecturas y se marca la ambigüedad.
 3. **Conocimiento estructurado** — se responde leyendo el archivo (`grep -n` → `sed -n 'A,Bp'`),
    nunca de memoria. Las fuentes cambian; el archivo manda.
-4. **Alcance definido** — registro, billetera/SubasCoins, consignación, visitas, ofertas
-   "En Vivo" y "Negociable", habilitación, comisiones, pagos, devoluciones, Riesgo Usuario,
-   SubasPass, sanciones, deudas, reclamos, fraude, requisitos técnicos. **No** da asesoría
-   legal ni resuelve casos particulares: remite a soporte de VMC.
+4. **Alcance** — herramienta de consulta interna: responde sobre **todo lo que digan las
+   fuentes, sin temas vedados**, incluido el contenido legal y operativo (responsabilidades,
+   sanciones, reclamos, disputas, penalidades), y puede aplicar esas reglas a un caso descrito.
+   El único límite es **de exactitud, no de tema**: no inventa lo que no está en `reference/`
+   —incluidos datos vivos como precios, calendario o saldo de una cuenta— y no garantiza el
+   resultado de un caso legal concreto; si el caso excede las fuentes, remite a soporte/legal de VMC.
 
 ## Refrescar las fuentes
 
