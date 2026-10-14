@@ -1,4 +1,4 @@
-<!-- Generado por scripts/refresh.py el 2026-08-19 desde https://www.vmcsubastas.com/condiciones-y-terminos
+<!-- Generado por scripts/refresh.py el 2026-10-14 desde https://www.vmcsubastas.com/condiciones-y-terminos
      NO editar a mano: se sobrescribe en cada refresh. -->
 
 # Condiciones y Términos
@@ -65,7 +65,7 @@ Todo usuario reconoce y acepta las presentes Condiciones y Términos a fin de ut
 
 **23.   Visitas/Inspecciones físicas:** Es la capacidad de visitar, bajo previa cita, los bienes o activos cuya oportunidad de compra está siendo ofrecida por el vendedor. Toda visita es para realizar una inspección visual, cualquier manipulación y/o revisión mecánica será denegada. El usuario declara conocer y aceptar que cada vendedor y/o almacén, tendrá sus propias reglas y requisitos, según sus propias políticas internas. VMC Subastas únicamente coordina la agenda.
 
-**24.   SubasPass:** Suscripción anual que actúa como pase VIP al mundo SubasTop. Permite participar en todas las subastas del ecosistema Subastop con una consignacion de valor 0.
+**24.   SubasPass:** Suscripción que actúa como pase VIP al mundo SubasTop. Permite participar en las ofertas disponibles en plataforma con una consignacion de valor 0 y según condiciones indicadas en las presentes CyT.
 
 **25.   Consignación:** Es la actividad que todo usuario debe realizar para poder publicar y/o participar de una oferta. Las consignaciones podrán ser expresadas en SubasCoins y/o US$ dólares americanos.
 
@@ -310,6 +310,8 @@ Las solicitudes serán evaluadas en estricto cumplimiento del artículo 97 del C
 
 **c.**  En caso la adquisición de SubasCoins tenga una antigüedad mayor a doce (12) meses, se aplicará un “Fee por devolución de SubasCoins”, equivalente a diez (10) SubasCoins, el cual será descontado del monto a devolver. En estos casos, el reembolso se realizará únicamente a cuentas bancarias que se encuentren a nombre del titular de la cuenta en la plataforma, las cuales deberán ser proporcionadas en la solicitud enviada por correo electrónico.
 
+**d.**  En caso el usuario solicite la devolución de Subascoins y estos provengan de fondos depositados como saldo en dólares y posteriormente convertidos a SubasCoins, VMC Subastas realizará la conversión de dichos SubasCoins nuevamente a saldo en dólares, para habilitar al usuario la gestión de su devolución a través de la devolución de saldo. Esta conversión no constituye por sí misma la devolución de los fondos; una vez realizada, el usuario deberá continuar con el flujo de devolución de saldo establecido por la plataforma aplicándose los requisitos, condiciones, plazos y fees correspondientes conforme a las presentes Condiciones y Términos.
+
 #### 2.3. Respecto al saldo en US$ dólares americanos
 
 **a.**  La recarga de saldo en US$ dólares americanos realizado(s) se realiza a través del Banco de Crédito del Perú, usando su C.U.U. por medio de los canales digitales del BCP o por depósito en ventanilla.
@@ -493,7 +495,7 @@ Todo usuario reconoce y acepta que:
 
 #### 8.2. Respecto a sus responsabilidades como ganador habilitado
 
-**a.**  Deberá realizar el pago de la comisión por uso del servicio a VMC SUBASTAS como parte de la primera etapa post habilitación.
+**a.**  Deberá realizar el pago de la comisión y/o fee de habilitación por uso del servicio a VMC SUBASTAS como parte de la primera etapa post habilitación.
 
 **b.**  La comisión por el uso del servicio deberá ser pagada inclusive cuando el perfeccionamiento de la venta se vea truncado por el incumplimiento en alguna de sus responsabilidades como ganador habilitado. VMC procederá a amortizar de manera parcial la deuda correspondiente detrayendo el íntegro del valor en billetera.
 
@@ -501,11 +503,11 @@ Todo usuario reconoce y acepta que:
 
 **d.**   Deberá adjuntar los documentos requeridos por el vendedor a través del módulo “Tu Actividad”.
 
-**e.**  El monto de la comisión por uso del servicio podrá ser un monto fijo (mínimo US$50.00, en caso el cálculo de la comisión arroje un monto menor a US$50.00) o un monto calculado sobre el valor de compra de cada oferta, en función al porcentaje que se administre, lo indicará en el detalle de la oferta. Los cobros por concepto de comisión se registran y exigen en SubasCoins. 
+**e.**  El monto de la comisión por uso del servicio podrá ser un valor fijo (con un mínimo de US$ 50.00, aplicable en caso el cálculo porcentual arroje una cifra menor) o un monto calculado sobre el valor de compra de cada oferta, según el porcentaje aplicable que se indicará en el detalle de la misma. Los cobros por concepto de comisión y fee de habilitación (en caso aplique según el detalle de la oferta) se registran y exigen en SubasCoins. En caso de contar con saldo disponible en dólares (US$), el sistema realizará la conversión automática a SubasCoins para efectuar el pago de manera exitosa.
 
 **f.**  Estará imposibilitado de endosar o transferir la titularidad o su derecho sobre la oportunidad de compra de la oferta a terceros.
 
-**g.**  Una vez pagada la comisión, el ganador habilitado recibirá las instrucciones de pago brindadas por el vendedor, las que deberá seguir dentro de los plazos indicados.
+**g.**  Una vez pagada la comisión, el ganador habilitado recibirá las instrucciones de pago brindadas por el vendedor, las que deberá seguir dentro de los plazos detallados.
 
 **h.**  El vendedor se reserva el derecho de solicitar al ganador habilitado cualquier documento(s) y/o dato(s) adicional(es) que estime conveniente, y de incumplir lo solicitado podrá ceder la condición de ganador. 
 
@@ -523,9 +525,9 @@ Todo usuario reconoce y acepta que:
 
 ### 9. Subaspass
 
-**a.**  SubasPass es una suscripción, que actúa como pase VIP en el ecosistema de Subastop.
+**a.**  SubasPass es una suscripción, que actúa como pase VIP en VMC Subastas.
 
-**b.** El beneficio de SubasPass consiste en la facultad de participar en todas las subastas del ecosistema de Subastop consignando 0 SubasCoins, siempre que la cuenta del Usuario se encuentre habilitada y libre de deuda y/o bloqueos por parte del vendedor.
+**b.** El beneficio de SubasPass consiste en la facultad de participar en todas las subastas de plataforma consignando 0 SubasCoins, siempre que la cuenta del Usuario se encuentre habilitada y libre de deuda y/o bloqueos por parte del vendedor.
 
 **c.**  En caso el Usuario incurra en incumplimientos que generen deuda o la inhabilitación de su cuenta, el beneficio de SubasPass quedará inaccesible hasta que regularice su situación.
 
@@ -589,7 +591,7 @@ iv. Riesgo Alto. - Todo puntaje negativo.
 
 #### 11.2. Respecto a la publicación de particulares
 
-**a.** Podrán solicitar la publicación de activos en la plataforma VMC Subastas todas las personas naturales o jurídicas que completen satisfactoriamente el formulario de publicación habilitado en plataforma para tal fin y realicen el pago correspondiente de treinta (30) SubasCoins por concepto de “Fee por publicación”.
+**a.** Podrán solicitar la publicación de activos en la plataforma VMC Subastas todas las personas naturales o jurídicas que completen satisfactoriamente el formulario de publicación habilitado en plataforma para tal fin y realicen el pago correspondiente de veinticinco (25) SubasCoins por concepto de “Fee por publicación”.
 
 **b.** El pago de este Fee por publicación otorga el derecho a mantener el activo publicado en VMC Subastas. La oferta podrá ser republicada sin costos adicionales hasta que ocurra cualquiera de los siguientes eventos:
 
