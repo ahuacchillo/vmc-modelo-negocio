@@ -1,4 +1,4 @@
-<!-- Generado por scripts/refresh.py el 2026-10-14 desde https://www.vmcsubastas.com/condiciones-y-terminos
+<!-- Generado por scripts/refresh.py el 2026-10-15 desde https://www.vmcsubastas.com/condiciones-y-terminos
      NO editar a mano: se sobrescribe en cada refresh. -->
 
 # Condiciones y Términos

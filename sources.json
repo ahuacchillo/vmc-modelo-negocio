@@ -4,7 +4,7 @@
       "titulo": "Términos y Condiciones",
       "url": "https://www.vmcsubastas.com/condiciones-y-terminos",
       "archivo": "reference/terminos-y-condiciones.md",
-      "ultimo_sync": "2026-10-14",
+      "ultimo_sync": "2026-10-15",
       "modo_ingesta": "requests",
       "documentos": 1,
       "secciones": 61,
@@ -14,12 +14,12 @@
       "titulo": "Centro de Ayuda",
       "url": "https://centro-de-ayuda-vmc.vercel.app/",
       "archivo": "reference/centro-de-ayuda.md",
-      "ultimo_sync": "2026-10-14",
+      "ultimo_sync": "2026-10-15",
       "modo_ingesta": "requests",
       "documentos": 22,
       "secciones": 136,
       "caracteres": 54881
     }
   },
-  "ultimo_sync": "2026-10-14"
+  "ultimo_sync": "2026-10-15"
 }
