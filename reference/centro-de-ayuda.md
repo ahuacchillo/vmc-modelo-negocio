@@ -1,4 +1,4 @@
-<!-- Generado por scripts/refresh.py el 2026-10-15 desde https://centro-de-ayuda-vmc.vercel.app/
+<!-- Generado por scripts/refresh.py el 2026-11-18 desde https://centro-de-ayuda-vmc.vercel.app/
      NO editar a mano: se sobrescribe en cada refresh. -->
 
 # Centro de Ayuda — VMC Subastas
