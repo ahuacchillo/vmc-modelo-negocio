@@ -1,17 +1,17 @@
-<!-- Generado por scripts/refresh.py el 2026-11-18 desde https://www.vmcsubastas.com/condiciones-y-terminos
+<!-- Generado por scripts/refresh.py el 2026-12-10 desde https://www.vmcsubastas.com/condiciones-y-terminos
      NO editar a mano: se sobrescribe en cada refresh. -->
 
 # Condiciones y Términos
 
 ## I. INTRODUCCIÓN
 
-SUBASTOP S.A.C. (R.U.C. N° 20522679781) presta, a través de su Marketplace digital www.vmcsubastas.com (en adelante, el “Marketplace”), un servicio de Subasta Digital, que permite el acceso y participación de los Usuarios en procesos electrónicos de oferta y/o negociación de activos de propiedad de terceros. El Servicio es de carácter privado. Podrán acceder y participar las personas naturales o jurídicas que mantengan una Cuenta activa y cumplan los mecanismos de acceso habilitados conforme a las presentes Condiciones y Términos. SUBASTOP S.A.C. actúa exclusivamente como intermediario tecnológico y organizador digital del proceso, facilitando el acceso a salas virtuales, herramientas de participación, registro de actividad y visualización de información previamente proporcionada por los Vendedores. SUBASTOP S.A.C. no se encarga del diagnóstico, inspección y/o verificación del estado mecánico, técnico, estético o legal de los activos ofrecidos, así como ni conoce su estado de conservación, funcionamiento o idoneidad. Los activos ofrecidos en el Marketplace se presentan “como están y donde están”, de acuerdo con la información, condiciones y manifestaciones proporcionadas por sus respectivos propietarios y/o vendedores, salvo por la información expresamente verificada y publicada por SUBASTOP S.A.C. en su interfaz. En consecuencia, SUBASTOP S.A.C. no otorga garantía alguna, ni asume responsabilidad por la operatividad, calidad, aptitud, funcionamiento o adecuación de los activos, siendo exclusiva responsabilidad del Usuario realizar las verificaciones que considere pertinentes antes de participar en cualquier proceso. SUBASTOP S.A.C. se reserva el derecho de modificar las presentes Condiciones y Términos. Las modificaciones de carácter sustancial y/o material serán comunicadas al correo electrónico registrado en plataforma. El Usuario podrá oponerse si así lo requiere y solicitar la baja de su cuenta al mail [email protected]. En caso de no hacerlo, y continuar el uso del Servicio, esto implica la aceptación de estos. El tratamiento de datos personales se rige por la Política de Privacidad la cual se encuentra disponible en el siguiente enlace http://vmcsubastas.com/politica-privacidad-general. SUBASTOP S.A.C., se reserva el derecho por decisión propia o a solicitud del Vendedor, de retirar ofertas, restringir, suspender o cancelar el acceso al Servicio o a determinadas funcionalidades del Marketplace, cuando ello resulte necesario para el adecuado funcionamiento del ecosistema, la protección de los usuarios, el cumplimiento de las presentes Condiciones y Términos o por razones operativas, técnicas o legales. Cualquier persona en su condición de usuario, declara haber leído y comprendido las Condiciones y Términos que se describen en el presente documento, prestando su consentimiento y aceptación previa, informada y expresa. El incumplimiento de estas Condiciones y Términos otorgará el derecho a VMC SUBASTAS a imponer las medidas correctivas descritas en este instrumento.
+SUBASTOP S.A.C. (R.U.C. N° 20522679781) presta, a través de su Marketplace digital www.vmcsubastas.com (en adelante, el “Marketplace”), un servicio de Subasta Digital, que permite el acceso y participación de los Usuarios en procesos electrónicos de oferta y/o negociación de bienes de propiedad de terceros. El Servicio es de carácter privado. Podrán acceder y participar las personas naturales o jurídicas que mantengan una Cuenta activa y cumplan los mecanismos de acceso habilitados conforme a las presentes Condiciones y Términos. SUBASTOP S.A.C. actúa exclusivamente como intermediario tecnológico y organizador digital del proceso, facilitando el acceso a salas virtuales, herramientas de participación, registro de actividad y visualización de información previamente proporcionada por los Vendedores. SUBASTOP S.A.C. no se encarga del diagnóstico, inspección y/o verificación del estado mecánico, técnico, estético o legal de los bienes ofrecidos, así como ni conoce su estado de conservación, funcionamiento o idoneidad. Los bienes ofrecidos en el Marketplace se presentan “como están y donde están”, de acuerdo con la información, condiciones y manifestaciones proporcionadas por sus respectivos propietarios y/o vendedores, salvo por la información expresamente verificada y publicada por SUBASTOP S.A.C. en su interfaz. En consecuencia, SUBASTOP S.A.C. no otorga garantía alguna, ni asume responsabilidad por la operatividad, calidad, aptitud, funcionamiento o adecuación de los bienes, sin perjuicio de la responsabilidad que le corresponda por los servicios que presta directamente o por dolo o culpa, siendo exclusiva responsabilidad del Usuario realizar las verificaciones que considere pertinentes antes de participar en cualquier proceso. SUBASTOP S.A.C. se reserva el derecho de modificar las presentes Condiciones y Términos. Las modificaciones de carácter sustancial y/o material serán comunicadas al correo electrónico registrado en plataforma. El Usuario podrá oponerse si así lo requiere y solicitar la baja de su cuenta al mail [email protected]. En caso de no hacerlo, y continuar el uso del Servicio, esto implica la aceptación de estos. El tratamiento de datos personales se rige por la Política de Privacidad la cual se encuentra disponible en el siguiente enlace http://vmcsubastas.com/politica-privacidad-general. SUBASTOP S.A.C., se reserva el derecho por decisión propia o a solicitud del Vendedor, de retirar ofertas, restringir, suspender o cancelar el acceso al Servicio o a determinadas funcionalidades del Marketplace, cuando ello resulte necesario para el adecuado funcionamiento del ecosistema, la protección de los usuarios, el cumplimiento de las presentes Condiciones y Términos o por razones operativas, técnicas o legales. Cualquier persona en su condición de usuario, declara haber leído y comprendido las Condiciones y Términos que se describen en el presente documento, prestando su consentimiento y aceptación previa, informada y expresa. El incumplimiento de estas Condiciones y Términos otorgará el derecho a VMC SUBASTAS a imponer las medidas correctivas descritas en este instrumento.
 
 REGLAS DE LA COMUNIDAD
 
 **a.**  VMC Subastas es una plataforma construida por personas que compran y venden de manera segura y responsable. Nuestra comunidad se sustenta en la confianza y la colaboración entre usuarios. Cada usuario es parte esencial de este ecosistema y contribuye a mantener un espacio sano y transparente.
 
-**b.**  Valoramos la claridad y la honestidad. Por ello, invitamos a describir los vehículos con precisión, incluir fotos reales y detallar todas las condiciones de venta. Publicaciones transparentes y completas facilitan una compra informada y fortalecen la confianza en nuestra comunidad.
+**b.**  Valoramos la claridad y la honestidad. Por ello, invitamos a describir los bienes con precisión, incluir fotos reales y detallar todas las condiciones de venta. Publicaciones transparentes y completas facilitan una compra informada y fortalecen la confianza en nuestra comunidad.
 
 **c.**  Cumplir con los acuerdos es la base de toda relación de confianza. Al cerrar un trato, te comprometes a respetar el precio, la calidad y los plazos acordados. La puntualidad en las entregas y la seriedad en las transacciones contribuyen a un ecosistema sostenible y respetuoso.
 
@@ -21,37 +21,37 @@ Todo usuario reconoce y acepta las presentes Condiciones y Términos a fin de ut
 
 **1.    Marketplace:** Es la plataforma digital en donde se prestan los servicios de VMC SUBASTAS (www.vmcsubastas.com).
 
-**2.    Servicios:** Conjunto de actividades destinadas a facilitar la interacción entre los usuarios del Marketplace. 
+**2.    Servicios:** Conjunto de actividades destinadas a facilitar la interacción entre los usuarios del Marketplace.
 
 **3.    Proceso de Registro:** Es el conjunto de actividades que todo interesado en usar los servicios prestados en el Marketplace debe realizar para crear una cuenta.
 
-**4.    Usuario(s):** Todo individuo  que, como resultado del proceso de registro, obtiene las capacidades para administrar una cuenta en VMC SUBASTAS.
+**4.    Usuario(s):** Todo individuo que, como resultado del proceso de registro, obtiene las capacidades para administrar una cuenta en VMC SUBASTAS.
 
 **5.    Actividad:** Es toda interacción entre usuario y el Marketplace.
 
 **6.    Cuenta:** Es el vehículo digital que permite a los usuarios acceder a los servicios del Marketplace. Las cuentas son personales e intransferibles y solo pueden ser accedidas por el usuario titular utilizando las credenciales creadas durante el proceso de registro.
 
-**7.    C.U.U. (Código único de usuario):**  Secuencia alfanumérica autogenerada de manera aleatoria por el sistema la cual es asignada a una cuenta en el Proceso de Registro.
+**7.    C.U.U. (Código único de usuario):** Secuencia alfanumérica autogenerada de manera aleatoria por el sistema la cual es asignada a una cuenta en el Proceso de Registro.
 
 **8.    Billetera digital:** Módulo donde el usuario administra sus fondos, ya sean SubasCoins o US$ dólares americanos. Esta Billetera digital es única, personal e intransferible, se encuentra encriptada y registrará cada una de las transacciones del usuario en el Marketplace. Por efectos prácticos sólo se podrán visualizar las transacciones efectuadas en los últimos 3 meses. El historial completo de transacciones estará disponible a solicitud escrita del Usuario mediante correo electrónico a [email protected].
 
-**9.    SubasCoins:** Son créditos internos prepagados, emitidos y administrados por SUBASTOP S.A.C., de uso exclusivo, cerrado y limitado al Marketplace y que permiten al Usuario consumir el servicio. 
+**9.    SubasCoins:** Son créditos internos prepagados, emitidos y administrados por SUBASTOP S.A.C., de uso exclusivo, cerrado y limitado al Marketplace y que permiten al Usuario consumir el servicio.
 
-**10.   Recarga:** Es la actividad que realiza un usuario para agregar US$ dólares americanos a su billetera digital.
+**10.   Recarga de dólares:** Es la actividad que realiza un usuario para agregar US$ dólares americanos a su billetera digital.
 
-**11.   Saldo:** Es el monto en US$ dólares americanos disponible en la billetera digital de un usuario.
+**11.   Saldo en Dólares:** Son los fondos en dólares americanos (US$) disponibles en la Billetera digital del Usuario.
 
-**12.   Devolución de Saldo:** Es la solicitud de un usuario para transferir el total neto, después de "Fees”, del saldo en US$ dólares americanos disponibles en su billetera, a una cuenta bancaria que corresponda al Sistema Financiero Nacional.
+**12.   Devolución de Dólares:** Es la solicitud de un usuario para transferir el total neto, después de “Fees”, de sus dólares americanos (US$) disponibles en su billetera, a una cuenta bancaria que corresponda al Sistema Financiero Nacional.
 
 **13.   Riesgo Usuario:** Es una medida cualitativa de evaluación del comportamiento del usuario en el Marketplace, definido por los Puntos VMC.
 
 **14.   Puntos VMC:** Unidad de medida que define el nivel de Riesgo de cada Usuario en plataforma, según descrito en el Título IV, Numeral 10.
 
-**15.   Canje de Puntos VMC:** Es el intercambio voluntario de Subascoins por Puntos VMC a fin de mejorar su riesgo de forma inmediata según lo contemplado en el Título I, Numeral 10. El canje de puntos es una Operación final y definitiva.
+**15.   Canje de Puntos VMC:** Es la operación voluntaria mediante la cual el Usuario intercambia SubasCoins por Puntos VMC para mejorar su calificación de riesgo en el Marketplace, conforme a las condiciones establecidas en el Título IV, numeral 10. Los puntos obtenidos tras esta operación, se acreditan de forma inmediata.
 
-**16.   Vendedor:** Es todo usuario, ya sea persona natural o jurídica, que utiliza los servicios digitales del Marketplace para ofrecer oportunidades de compra de activos sobre los que tiene los derechos de venta.
+**16.   Vendedor:** Es todo usuario, ya sea persona natural o jurídica, que utiliza los servicios digitales del Marketplace para ofrecer oportunidades de compra de bienes sobre los que tiene los derechos de venta.
 
-**17.   Activo:** Es el insumo principal del proceso de publicación. Los activos pueden ser nuevos o seminuevos (usados), operativos o inoperativos y encontrarse bajo la condición siniestrado(s), salvamento o chatarra lo cual presupone, que, al momento de su entrega, puede presentar faltantes, cambio de accesorios o daños ocultos por lo que carecen de las garantías. Es facultad del usuario verificar el estado del activo.
+**17.   Activo:** Es el bien ofrecido a través del Marketplace. Los activos pueden ser nuevos o seminuevos (usados), operativos, inoperativos y encontrarse bajo la condición siniestrado(s), salvamento o chatarra. Según su estado, pueden presentar faltantes, modificaciones en sus accesorios, desperfectos o daños ocultos. Es facultad del usuario verificar el estado real del activo; para ello, el usuario podrá basarse en la información descrita en el detalle de la oferta, indagar a través de los medios externos que considere necesarios, así como llevar a cabo una visita o inspección presencial del bien.
 
 **18.   Proceso de publicación:** Es el conjunto de actividades necesarias para crear una oferta, ya sea por gestión propia del vendedor o por encargo explícito del mismo.
 
@@ -63,15 +63,15 @@ Todo usuario reconoce y acepta las presentes Condiciones y Términos a fin de ut
 
 **22.   Complejidad del Ofrecimiento:** Indicador que pretende medir de manera objetiva las dificultades asociadas al perfeccionamiento de la operación entre comprador y vendedor. A mayor cantidad de trámites que el ganador habilitado debe realizar, mayor será la complejidad. Existen tres niveles de complejidad: fácil, regular y experto.
 
-**23.   Visitas/Inspecciones físicas:** Es la capacidad de visitar, bajo previa cita, los bienes o activos cuya oportunidad de compra está siendo ofrecida por el vendedor. Toda visita es para realizar una inspección visual, cualquier manipulación y/o revisión mecánica será denegada. El usuario declara conocer y aceptar que cada vendedor y/o almacén, tendrá sus propias reglas y requisitos, según sus propias políticas internas. VMC Subastas únicamente coordina la agenda.
+**23.   Visitas/Inspecciones físicas:** Es la capacidad de visitar, bajo previa cita, los bienes o activos cuya oportunidad de compra está siendo ofrecida por el vendedor. Toda visita es para realizar una inspección visual, cualquier manipulación y/o revisión mecánica será denegada. El usuario declara conocer y aceptar que cada vendedor y/o almacén, tendrá sus propias reglas y requisitos, según sus propias políticas internas. VMC Subastas únicamente coordina la agenda. En la Oferta Basic, el Ganador tiene derecho a visitar e inspeccionar el bien antes de pagar, conforme al numeral 6.5 del Título IV; en tecnología, electrodomésticos y línea blanca, la verificación física incluye comprobar que el bien enciende y funciona. El ejercicio de las visitas no se condiciona a que VMC SUBASTAS habilite una agenda de visitas.
 
-**24.   SubasPass:** Suscripción que actúa como pase VIP al mundo SubasTop. Permite participar en las ofertas disponibles en plataforma con una consignacion de valor 0 y según condiciones indicadas en las presentes CyT.
+**24.   SubasPass:** Suscripción que actúa como pase VIP al mundo SubasTop. Permite participar en las ofertas disponibles en plataforma con una consignacion de valor 0 y según condiciones indicadas en las presentes CyT. En la Oferta Basic, la participación sin consignación se sujeta a los fondos disponibles exigidos por las presentes condiciones y términos.
 
-**25.   Consignación:** Es la actividad que todo usuario debe realizar para poder publicar y/o participar de una oferta. Las consignaciones podrán ser expresadas en SubasCoins y/o US$ dólares americanos.
+**25.   Consignación:** Es el monto que todo Usuario mantiene temporalmente retenido en su Billetera digital para participar en determinadas ofertas del Marketplace. Puede expresarse en SubasCoins y/o dólares americanos (US$), según la modalidad de oferta. Su liberación o aplicación a los cargos correspondientes se realizará conforme a las condiciones específicas de cada modalidad detallado en las presentes Condiciones y Términos.
 
-**26.   Oferta "En Vivo":** Modelo de subasta virtual en el cual dos o más participantes compiten en tiempo real, enviando sus bids en sala para ganar la oportunidad de compra de un activo. 
+**26.   Oferta "En Vivo":** Modelo de subasta virtual en el cual dos o más participantes compiten en tiempo real, enviando sus bids en sala para ganar la oportunidad de compra de un activo.
 
-**27.   Participante(s):** El o los usuarios que luego de consignar en una oferta, realizan uno o más bids en sala, durante el proceso "En Vivo" o inician una negociación en una oferta “Negociable".
+**27.   Participante(s):** Usuarios que, cumpliendo los requisitos de Consignación o disponibilidad de fondos que correspondan, participan en una oferta mediante bids o Propuestas, según la modalidad aplicable.
 
 **28.   Cuota mínima de participación:** Cantidad mínima de usuarios conectados a sala que se requiere para dar inicio al proceso "En Vivo". Este número siempre se muestra en el detalle de la oferta.
 
@@ -83,27 +83,27 @@ Todo usuario reconoce y acepta las presentes Condiciones y Términos a fin de ut
 
 **32.   Precio Reserva:** Es una variable confidencial, definida durante el proceso de publicación por el vendedor, la que le brinda la capacidad de reservarse el derecho de habilitación según su criterio y/o políticas internas.
 
-**33.   Oferta “Negociable'':**  Es un tipo de ofrecimiento en el cual los usuarios tienen la capacidad de iniciar un proceso de negociación directa con el vendedor, en busca de ganar la oportunidad de compra.
+**33.   Oferta “Negociable'':** Es un tipo de ofrecimiento en el cual los usuarios tienen la capacidad de iniciar un proceso de negociación directa con el vendedor, en busca de ganar la oportunidad de compra.
 
 **34.   Propuesta:** Intención de compra enviada por un participante en una oferta negociable.
 
-**35.   Gana Ya:** Variable opcional de una oferta. Un usuario podrá ganar de manera inmediata la oportunidad de compra aceptando el valor Gana Ya. Para ejecutar la opción, el usuario necesita contar con fondos para pagar la comisión por uso del servicio o el fee de habilitación. El vendedor se reserva el derecho de habilitación.
+**35.   Gana Ya:** Variable opcional de una oferta que permite al Usuario aceptar el precio establecido por el Vendedor para obtener de manera inmediata una oportunidad de compra, conforme a las condiciones de la oferta. Su ejecución está sujeta al pago de los cargos aplicables y a las reglas correspondientes a cada modalidad. En las ofertas sujetas a habilitación, el ejercicio de Gana Ya, no elimina los controles de internos propios del vendedor antes de gestionarse la buena pro respectiva.
 
 **36.   Proceso de habilitación:** Conjunto de actividades necesarias que realiza un vendedor para que un ganador pueda iniciar el proceso de compra.
 
-**37.   Valor de compra:** Es el monto representado por el último bid válido en una oferta “En Vivo” o propuesta de negociación aceptada en una oferta “Negociable”, que el ganador habilitado deberá pagar al vendedor. Este monto puede incluir el Impuesto General a las Ventas (IGV) aplicable a la transacción, según lo indicado en el detalle de la oferta.
+**37.   Valor de compra:** Es el precio del activo determinado por el último bid válido en una oferta “En Vivo” o por el valor aceptado entre el Comprador y el Vendedor en las modalidades “Negociable” u “Oferta Basic”. Es el importe que corresponde pagar al Vendedor para concretar la compraventa, conforme a las condiciones de cada oferta. Este valor podrá incluir el Impuesto General a las Ventas (IGV), cuando corresponda, según lo informado en el detalle de la oferta.
 
 **38.   Oportunidad de Compra:** Es lo que obtiene el ganador de una Oferta “En Vivo” o “Negociable”.
 
-**39.   Ganador:** Es aquel participante que realiza el último bid válido en una oferta "En Vivo" o que logró llegar a un acuerdo con el vendedor de una oferta “Negociable". En el contexto de una oferta "En Vivo" existirán las siguientes modalidades de ganador: (i) Ganador directo: quien realiza el último bid válido en una oferta "En Vivo" sin Precio Reserva; y, (ii) Mejor Postor: quien realiza el último bid válido en una oferta "En Vivo" con Precio Reserva, según lo descrito en Título IV, Numeral 5.3.
+**39.   Ganador:** Es el Participante que obtiene una oportunidad de compra al realizar el último bid válido en una oferta “En Vivo”, alcanzar un acuerdo con el Vendedor en una oferta “Negociable” o, en una “Oferta Basic”, cuando el Vendedor acepta su Propuesta, el Comprador acepta una contraoferta del Vendedor o acepta el valor Gana Ya. En el contexto de una oferta "En Vivo" existirán las siguientes modalidades de ganador: (i) Ganador directo: quien realiza el último bid válido en una oferta "En Vivo" sin Precio Reserva; y, (ii) Mejor Postor: quien realiza el último bid válido en una oferta "En Vivo" con Precio Reserva.
 
-**40.   Comisión:** Es un monto que todo ganador habilitado deberá pagar por concepto de uso de los servicios del Marketplace.
+**40.   Comisión:** Es un monto que todo ganador habilitado deberá pagar por concepto de uso de los servicios del Marketplace, cuando corresponda y según las condiciones de la oferta.
 
-**41.   Proceso de Compra:** Secuencia de acciones que el ganador habilitado deberá seguir para perfeccionar la operación con el vendedor, según las instrucciones recibidas. El proceso de compra varía dependiendo de cada vendedor.
+**41.   Proceso de Compra:** Secuencia de acciones que el ganador habilitado deberá seguir para perfeccionar la operación con el vendedor, según las instrucciones recibidas. El proceso de compra varía dependiendo de cada vendedor. En la Oferta Basic, el Ganador y el Vendedor coordinan la compraventa conforme al numeral 6.5.j del Título IV, sin habilitación.
 
-**42.   Sanción:** Medida correctiva cualitativa, aplicable a todo usuario que incumpla sus responsabilidades como participante y/o ganador habilitado.
+**42.   Sanción:** Es una medida aplicada por VMC SUBASTAS a un Usuario cuando se determina que ha incumplido alguna de las obligaciones o prohibiciones establecidas en las presentes Condiciones y Términos, conforme a las reglas y procedimientos correspondientes.
 
-**43.   Penalidad:** Medida correctiva cuantitativa, aplicable a todo usuario que incumpla sus responsabilidades como ganador habilitado.
+**43.   Penalidad:** Consecuencia económica que VMC SUBASTAS podrá aplicar a un Usuario por el incumplimiento de las obligaciones establecidas en las presentes Condiciones y Términos, únicamente en los supuestos y bajo las condiciones expresamente previstas en el contrato y conforme a la normativa aplicable.
 
 **44.   Deuda:** Es el monto pendiente de pago que un usuario mantiene a favor de VMC SUBASTAS.
 
@@ -111,13 +111,29 @@ Todo usuario reconoce y acepta las presentes Condiciones y Términos a fin de ut
 
 **46.   Inhabilitación:** Es la pérdida de las capacidades de usar los servicios del Marketplace. Esta puede ser temporal, indefinida o permanente.
 
-**47.   Fee administrativo:** Es el pago que un usuario deberá realizar por el uso de los servicios de Devolución de Saldo en US$ dólares americanos. (Título IV, Numeral 2.4) y de activación (Título IV, Numeral 11.1).
+**47.   Fee administrativo:** Es el cargo que VMC SUBASTAS aplica por la gestión de solicitudes de devolución de dólares americanos (US$) disponibles en la Billetera digital del Usuario, conforme a las condiciones establecidas en el Título IV, numeral 2.3.1.
 
-**48. Fee de habilitación:** Es el monto que un ganador deberá pagar a VMC SUBASTAS por concepto de gastos administrativos, gestión interna y evaluaciones requeridas para ser habilitado e iniciar el proceso de compra, cuando se indique en las condiciones de la oferta.
+**48.   Fee de habilitación:** Es el monto que un ganador deberá pagar a VMC SUBASTAS por concepto de gastos administrativos, gestión interna y evaluaciones requeridas para ser habilitado e iniciar el proceso de compra, cuando se indique en las condiciones de la oferta.
 
-**49. Fee por uso de pasarela de pago:** Cargo adicional asociado al procesamiento de pagos realizados mediante determinados medios de pago o pasarelas electrónicas. El monto del cargo y los medios de pago que lo activan serán informados al Usuario de forma clara y previa en el flujo de compra, antes de confirmar la operación, conforme a lo detallado en el Título IV, Numeral 2.2.3.
+**49.   Fee por uso de pasarela de pago:** Cargo adicional asociado al procesamiento de pagos realizados mediante determinados medios de pago o pasarelas electrónicas. El monto del cargo y los medios de pago que lo activan serán informados al Usuario de forma clara y previa en el flujo de compra, antes de confirmar la operación.
 
-**50. Fee por publicación:** Cargo aplicable a vendedores particulares por la habilitación, gestión y publicación de activos dentro del Marketplace de VMC SUBASTAS.
+**50.   Fee por publicación:** Cargo aplicable a Usuarios Basic por la gestión y publicación de activos dentro del Marketplace de VMC SUBASTAS conforme el numeral 11.4 del Título IV.
+
+**51.   Usuario Basic:** Usuario con cuenta Basic (básica), sea persona natural o jurídica. La cuenta Basic (Básica) no posee la gestión de una tienda, por lo que permite publicar y negociar únicamente bajo la modalidad Negociable.
+
+**52.   Usuario Business:** Usuario con cuenta Business (Negocio), que está habilitado para gestionar una tienda. Publica en las modalidades "En Vivo" y "Negociable", y sus ofertas se rigen por el Proceso de habilitación. VMC SUBASTAS podrá requerir la migración a cuenta Business cuando el uso de una cuenta Basic sea comercial o habitual.
+
+**53.   Oferta Basic:** Oferta "Negociable" publicada por un Usuario con cuenta Basic (Básica). Comprende vehículos y bienes de las categorías tecnología, electrodomésticos y línea blanca. Las reglas propias de vehículos (pago con cheque de gerencia, formalización notarial, transferencia registral y AVT) se aplican solo a vehículos.
+
+**54.   Fee de activación:** Es el cargo que debe pagar el Ganador de una Oferta Basic al concretarse la Oferta, por concepto de registro de la operación y activación del SubasChat.
+
+**55.   Chat de coordinación (SubasChat):** Canal de mensajería de texto que VMC SUBASTAS activa entre el Ganador y el Vendedor de una Oferta Basic, una vez concretada la Oferta y cobrado automáticamente el Fee de activación, para coordinar directamente la compraventa del bien.
+
+**56.   Disputa:** Es el procedimiento que puede iniciar el Ganador o el Vendedor de una Oferta Basic concretada, a través de los canales habilitados en el Marketplace, para que VMC SUBASTAS evalúe posibles discrepancias o incumplimientos relacionados con las condiciones acordadas entre las partes.
+
+**57.   Garaje:** Espacio de la Cuenta donde el Usuario gestiona su información personal, administra los fondos de su billetera, revisa el historial de sus transacciones y guarda sus vehículos, con su Valorización referencial AVT, así como los demás bienes de las categorías de la Oferta Basic, para publicarlos después.
+
+**58.   AVT (Valorizador de Activo Vehicular) – Valorización referencial:** Estimación de precio de mercado de un vehículo, expresada en dólares americanos como un rango, calculada por el motor de valorización de SUBASTOP S.A.C. a partir de información de mercado. Esta información es gratuita, referencial y no constituye tasación, peritaje ni garantía de precio o estado del vehículo. Se muestra como "Valorización referencial AVT".
 
 ## III. DECLARACIONES DE LAS PARTES
 
@@ -129,39 +145,39 @@ Todo usuario reconoce y acepta que el presente documento tiene naturaleza contra
 
 **a.**  Las Condiciones y Términos, así como las demás políticas establecidas por VMC SUBASTAS han sido puestas oportunamente en su conocimiento y se encuentra totalmente de acuerdo con estas.
 
-**b.**  Por las características de su servicio, VMC SUBASTAS bajo ningún motivo califica como proveedor de los activos, por lo cual carece de responsabilidad sobre la idoneidad y/o aptitud para el uso de estos. La calificación de proveedor recae, única y exclusivamente, en el vendedor.
+**b.**  Por las características de su servicio, VMC SUBASTAS bajo ningún motivo califica como proveedor de los activos, por lo cual carece de responsabilidad sobre la idoneidad y/o aptitud para el uso de estos. VMC SUBASTAS responde únicamente por la idoneidad de los servicios que presta directamente: publicación, gestión de propuestas, registro de actividad, custodia de Consignaciones, declaración de Oferta concretada y/o habilitada, funcionamiento y seguridad del Chat de coordinación, cobros de fees, comisiones y penalizaciones y Valorización referencial AVT, así como por la información que ella misma verifique y publique.
 
 **c.**  VMC SUBASTAS se limita a brindar un espacio virtual donde sus usuarios puedan publicar ofertas y/o participar para ganar una oportunidad de compra.
 
-**d.**  VMC SUBASTAS presta un servicio de intermediación digital. La relación contractual de compraventa respecto a cada activo se forma exclusivamente entre el Vendedor y el Ganador habilitado, siendo VMC SUBASTAS ajena a dicha operación. VMC SUBASTAS bajo ningún motivo interviene en las operaciones realizadas entre el comprador y el vendedor, ni en el perfeccionamiento de la operación o las responsabilidades asumidas en el contrato definitivo, las que se acuerdan por cuenta, costo y riesgo entre el comprador y el vendedor.
+**d.**  VMC SUBASTAS presta un servicio de intermediación digital. La relación contractual de compraventa respecto a cada activo se forma exclusivamente entre el Vendedor y el Ganador habilitado, siendo VMC SUBASTAS ajena a dicha operación. VMC SUBASTAS bajo ningún motivo interviene en las operaciones realizadas entre el comprador y el vendedor, ni en el perfeccionamiento de la operación o las responsabilidades asumidas en el contrato definitivo, las que se acuerdan por cuenta, costo y riesgo entre el comprador y el vendedor..
 
-**e.**  Al utilizar los servicios del Marketplace, el Usuario reconoce toda responsabilidad respecto a los activos adquiridos recae directamente sobre el Vendedor conforme a la legislación aplicable. Las responsabilidades de VMC SUBASTAS se limitan al adecuado funcionamiento de su Marketplace, conforme al Título V de las presentes Condiciones y Términos.
+**e.**  Al utilizar los servicios del Marketplace, el Usuario reconoce toda responsabilidad respecto a los activos adquiridos recae directamente sobre el Vendedor conforme a la legislación aplicable. Las responsabilidades de VMC SUBASTAS se limitan al adecuado funcionamiento de su Marketplace, conforme al Título V de las presentes Condiciones y Términos. Para la Oferta Basic y el AVT, el alcance de los servicios propios de VMC SUBASTAS es el del literal b de este numeral; no se excluye ni limita la responsabilidad que corresponda por dolo o culpa respecto de esas funciones.
 
-**f.**  Sin perjuicio de lo anterior, los Usuarios cuentan con los derechos establecidos en el Código de Protección y Defensa del Consumidor (Ley 29571) respecto a los servicios directamente prestados por VMC SUBASTAS (acceso al Marketplace, procesamiento de pagos, gestión de SubasCoins y SubasPass).
+**f.**  Sin perjuicio de lo anterior, los Usuarios cuentan con los derechos establecidos en el Código de Protección y Defensa del Consumidor (Ley 29571) respecto a los servicios directamente prestados por VMC SUBASTAS (acceso al Marketplace, gestión de fondos, custodia de consignaciones, procesamiento de pagos de Fees, Comisiones y Penalizaciones, Publicación Basic, Valorización referencial AVT, Canje de Puntos,  y SubasPass, etc).
 
 **g.**  VMC SUBASTAS bajo ningún motivo asegura ni garantiza el acceso, o la prestación continua e ininterrumpida de sus servicios, a los participantes cuyos equipos y/o conexión a internet incumplan con los requisitos técnicos establecidos en el Título VII, Numeral 1.
 
 #### 1.2. Respecto a su actividad en plataforma
 
-**a.**  Siempre que se encuentre disponible, deberá agendar una visita para observar personalmente el (los) activos, incluidos en cada oferta de su interés, en su ubicación y de manera presencial o virtual, antes de consignar para participar, a solicitud del mismo vendedor. Cada usuario asume como propia la responsabilidad por las consignaciones, participaciones, los bids, las propuestas, compras y/o ventas que realice usando los servicios del Marketplace, inclusive si la oferta carece de la opción de visitas o por razones estrictamente imputables al usuario.
+**a.**  Siempre que se encuentre disponible, deberá agendar una visita para observar personalmente el (los) activos, incluidos en cada oferta de su interés, en su ubicación y de manera presencial o virtual, antes de consignar para participar, a solicitud del mismo vendedor. Cada usuario asume como propia la responsabilidad por las consignaciones, participaciones, los bids, las propuestas, compras y/o ventas que realice usando los servicios del Marketplace, inclusive si la oferta carece de la opción de visitas o por razones estrictamente imputables al usuario. En la Oferta Basic, la visita e inspección se coordina entre el Ganador y el Vendedor conforme al numeral 6.5.j del Título IV, antes de comprar y pagar; no se exige agendarla antes de consignar ni se condiciona a la disponibilidad de una agenda de visitas de VMC SUBASTAS.
 
-**b.**  Que el Precio Base nunca constituirá una propuesta final. 
+**b.**  Que el Precio Base nunca constituirá una propuesta final.
 
-**c.**  El detalle de la oferta es única y exclusivamente una invitación a realizar bids o proponer, según sea el caso, para ganar la oportunidad de compra de las ofertas publicadas por los vendedores en el Marketplace.
+**c.**  El detalle de la oferta es única y exclusivamente una invitación a realizar bids o proponer, según sea el caso, para ganar la oportunidad de compra de las ofertas publicadas por los vendedores en el Marketplace. En la Oferta Basic con Gana Ya, se aplica el compromiso previo del Vendedor y la concreción automática previstas en el numeral 6.4.f del Título IV.
 
-**d.**  Su cuenta es única e intransferible, estando prohibido su uso por parte de terceros, su venta, cesión o transferencia bajo cualquier modalidad a favor de un tercero, bajo pena de inhabilitación permanente. Del mismo modo, deberán mantener en absoluta confidencialidad su Código Único de Usuario y contraseña, asumiendo la responsabilidad de todas las actividades que se realicen utilizando su cuenta.
+**d.**  La cuenta es única, personal e intransferible. Está prohibido permitir su uso por terceros, así como venderla, cederla o transferirla bajo cualquier modalidad. El incumplimiento podrá dar lugar a la inhabilitación permanente, conforme al procedimiento y las condiciones establecidos en estos Términos y Condiciones. El Usuario deberá mantener en reserva su contraseña y demás credenciales de acceso, siendo responsable por su uso y por las actividades que le sean atribuibles, sin perjuicio de las responsabilidades que correspondan a VMC SUBASTAS.
 
-**e.**  Su cuenta es única e intransferible, estando prohibido su uso por parte de terceros, su venta, cesión o transferencia bajo cualquier modalidad a favor de un tercero, bajo pena de inhabilitación permanente. Del mismo modo, deberán mantener en absoluta confidencialidad su Código Único de Usuario y contraseña, asumiendo la responsabilidad de todas las actividades que se realicen utilizando su cuenta.
+**e.**  Cualquier otro inicio de sesión en simultáneo, inclusive de cuentas de usuario diferentes, que utilicen una misma dirección IP, será denegado como parte de la Política de prevención de fraude.
 
-**f.**  Cualquier otro inicio de sesión en simultáneo, inclusive de cuentas de usuario diferentes, que utilicen una misma dirección IP, será denegado como parte de la Política de prevención de fraude.
+**f.**  Los Usuarios podrán visualizar el Código Único de Usuario (C.U.U.) y el nivel de Riesgo Usuario de otros participantes, conforme a las funcionalidades de la plataforma. VMC SUBASTAS no muestra a otros Usuarios información personal reservada, como nombres, documentos de identidad, direcciones IP, cantidad de participaciones o datos sensibles, salvo en los casos permitidos por la normativa aplicable.
 
-**g.**  Podrá acceder a visualizar la actividad de otros usuarios en la plataforma y que otros podrán ver su actividad. Estos comprenden: CUU y nivel Riesgo Usuario. VMC SUBASTAS no comparte datos de identificación personal, incluida la dirección IP, cantidad de participaciones y/o datos sensibles con otros usuarios de la plataforma, conforme a la Ley de Protección de Datos personales N° 29733.
+**g.**  Las ofertas publicadas en condición de salvamento o chatarra carecen de garantías, razón por la que el acta de entrega del activo comprendido en la oferta y desde su ubicación, constituye título suficiente sobre su conformidad de recepción. Una vez entregado el activo, el comprador declara expresamente su conformidad sobre el estado del activo recibido, excluyendo a VMC Subastas de toda responsabilidad por faltantes, desperfectos.
 
-**h.**  Las ofertas publicadas en condición de salvamento o chatarra carecen de garantías, razón por la que el acta de entrega del activo comprendido en la oferta y desde su ubicación, constituye título suficiente sobre su conformidad de recepción. Una vez entregado el activo, el comprador declara expresamente su conformidad sobre el estado del activo recibido, excluyendo a VMC Subastas de toda responsabilidad por faltantes, desperfectos.
+**h.**  El Vendedor y/o Usuario Basic es responsable por la veracidad, exactitud y contenido de la información que proporcione para la publicación de sus ofertas en el Marketplace, así como por las consecuencias derivadas de dicha información.
 
-**i.**  Como vendedor, es el único responsable por todo el contenido que haga disponible en el Marketplace y de las consecuencias de su publicación.
+**i.**  Al enviar contenido a VMC SUBASTAS, el Usuario otorga una licencia no exclusiva, intransferible y revocable para usar, reproducir, exhibir y distribuir dicho contenido únicamente con la finalidad de operar, promocionar y mejorar el Marketplace de VMC SUBASTAS.
 
-**j.**  Al enviar contenido a VMC SUBASTAS, el usuario otorga una licencia no exclusiva, intransferible y revocable para usar, reproducir, exhibir y distribuir dicho contenido únicamente con la finalidad de operar, promocionar y mejorar el Marketplace VMC SUBASTAS. Esta licencia queda sin efecto cuando el usuario elimina el contenido de la plataforma o solicite la baja de su cuenta, salvo que el contenido haya sido incorporado a registros de actividad necesarios para el funcionamiento del servicio.
+Esta licencia quedará sin efecto cuando el Usuario elimine el contenido de la plataforma o solicite la baja de su cuenta, salvo respecto de la información que deba conservarse para el cumplimiento de obligaciones legales o la atención de operaciones realizadas.
 
 ### 2. DECLARACIONES DE VMC SUBASTAS
 
@@ -175,15 +191,17 @@ VMC Subastas reconoce, acepta y garantiza que:
 
 **c.**  Conforme a las presentes Condiciones y a los supuestos previstos en el Título V, una vez la oferta sea publicada, podrá:
 
-- Modificar las condiciones y/o variables de la(s) oferta(s) activas, siempre y cuando el Precio Base sea el mismo o menor.
+- Modificar las condiciones y/o variables de la(s) oferta(s) activas, siempre y cuando el Precio Base sea el mismo o menor. En la Oferta Basic, el valor Gana Ya no puede modificarse durante la vigencia de la publicación, conforme al numeral 6.4.f del Título IV.
 - Suspender, postergar y/o reprogramar la(s) oferta(s) publicadas en el Marketplace, así como cancelarlas o retirarlas, conforme a los supuestos previstos en las presentes Condiciones, por solicitud explícita del Vendedor, o por razones técnicas u operativas debidamente justificadas. En este caso, se liberarán las consignaciones.
 - Republicar la oferta, cuando ésta quede desierta.
 
-**d.**  VMC SUBASTAS no asume responsabilidad directa por el contenido publicado, transmitido o compartido por sus usuarios a través de la plataforma, actuando únicamente como intermediario tecnológico. Sin perjuicio de ello, VMC SUBASTAS prohíbe expresamente cualquier actividad que vulnere derechos de propiedad intelectual o cualquier otro derecho de terceros y, una vez que tome conocimiento efectivo de una posible infracción mediante notificación válida o por cualquier otro medio razonable, podrá remover, bloquear o restringir el acceso al contenido involucrado, reservándose el derecho de hacerlo con o sin notificación previa al usuario correspondiente, según las circunstancias del caso.
+**d.**  VMC SUBASTAS no asume responsabilidad directa por el contenido publicado, transmitido o compartido por los Usuarios a través de la plataforma, en su calidad de intermediario tecnológico, sin perjuicio de las responsabilidades que legalmente le correspondan.
 
-**e.**  VMC SUBASTAS se reserva el derecho de evaluar si el contenido publicado por los usuarios cumple con las presentes Condiciones y Términos de uso, así como con la normativa aplicable, políticas internas y derechos de terceros. En caso de detectar un incumplimiento o considerar que determinado contenido pudiera afectar la seguridad, integridad o correcto funcionamiento de la plataforma, VMC SUBASTAS podrá remover, bloquear o restringir dicho contenido y/o inhabilitar la cuenta asociada, conforme a los supuestos previstos en el Título V, con o sin notificación previa al Usuario, según la naturaleza y circunstancias del caso.
+Asimismo, prohíbe cualquier actividad que vulnere derechos de propiedad intelectual u otros derechos de terceros. Cuando tome conocimiento de una posible infracción, mediante una notificación válida o por cualquier otro medio razonable, podrá remover, bloquear o restringir el acceso al contenido involucrado, con o sin notificación previa al Usuario, según las circunstancias del caso.
 
-**f.**  A fin de garantizar la transparencia de los procesos, VMC SUBASTAS podrá analizar el comportamiento de los usuarios en el Marketplace y aplicar las medidas correctivas correspondientes, de manera razonable y proporcional, conforme a los supuestos previstos en el Título V de las presentes Condiciones.
+**e.**  VMC SUBASTAS se reserva el derecho de evaluar si el contenido publicado por los Usuarios cumple con las presentes Condiciones y Términos, la normativa aplicable, sus políticas internas y los derechos de terceros. Cuando detecte un incumplimiento o identifique contenido que pueda afectar la seguridad, integridad o correcto funcionamiento de la plataforma, podrá removerlo, bloquearlo o restringir su acceso, así como inhabilitar la cuenta asociada conforme a los supuestos previstos en el Título V, con o sin notificación previa al Usuario, según la naturaleza y circunstancias del caso.
+
+**f.**  A fin de promover la transparencia y el correcto funcionamiento de los procesos, VMC SUBASTAS podrá evaluar el comportamiento de los Usuarios en el Marketplace y aplicar las medidas correctivas que correspondan, de manera razonable y proporcional, conforme a los supuestos previstos en el Título V de las presentes Condiciones y Términos.
 
 **g.**  De verificarse una infracción, VMC SUBASTAS podrá remitir a solicitud explícita del usuario sancionado, penalizado y/o inhabilitado un informe donde precise las razones que justifican las medidas correctivas impuestas en su contra.
 
@@ -199,7 +217,7 @@ Todo usuario reconoce y acepta que:
 
 **a.**  Las personas que deseen usar el servicio deberán crear una cuenta en el Marketplace, para lo cual deberá completar el proceso de registro donde se le solicitarán los siguientes datos:
 
-i. Para el caso de personas naturales
+**i.**  Para el caso de personas naturales
 
 - Nombres y Apellidos completos
 - Documento Nacional de Identidad - DNI
@@ -208,12 +226,11 @@ i. Para el caso de personas naturales
 
 ii. Para el caso de personas jurídicas:
 
-- Nombres y Apellidos completos
+- Número de RUC
+- Nombres y Apellidos completos del representante o responsable
 - Documento Nacional de Identidad - DNI
 - Número de teléfono celular
 - Correo electrónico.
-- Números de teléfono celular
-- Número de RUC
 
 **b.**  La información será proporcionada en calidad de Declaración Jurada, asumiendo cualquier responsabilidad penal que se derive por la falsedad y/o inexactitud de estos, de conformidad con lo previsto en el artículo 438 del Código Penal.
 
@@ -225,15 +242,15 @@ ii. Para el caso de personas jurídicas:
 
 Se le asignará una billetera digital para transaccionar en el Marketplace.
 
-**a.**  En caso transcurran 14 días desde la creación de una cuenta sin haber realizado alguna actividad transaccional, ésta será dada de baja de manera automática.
+**a.**  En caso transcurran 14 días desde la creación de una cuenta sin haber realizado alguna actividad transaccional (adquisición de fondos, consignaciones, pagos de comisión, penalización, etc), ésta será dada de baja de manera automática.
 
-**b.**  Al dejar de iniciar sesión en el Marketplace por más de 12 meses consecutivos, VMC Subastas podrá convertir el íntegro del saldo en US$ dólares americanos en su billetera a SubasCoins, de manera automática e irreversible.
+**b.**  Al cumplirse cuarenta y ocho (48) meses consecutivos sin inicio de sesión ni actividad transaccional, VMC SUBASTAS podrá declarar la cuenta en estado de abandono por inactividad. Previamente, comunicará esta situación al correo electrónico registrado, para permitir al Usuario reactivar su cuenta o solicitar la devolución de sus fondos.
 
-**c.**  Al cumplirse cuarenta y ocho (48) meses consecutivos sin inicio de sesión ni actividad transaccional, y habiendo agotado las notificaciones respectivas. VMC SUBASTAS podrá declarar la cuenta en estado de cierre por abandono. En dicho supuesto, el saldo disponible en US$ quedará en custodia por un período adicional de doce (12) meses, durante el cual el Usuario podrá reclamarlo mediante solicitud escrita a [email protected] acreditando su identidad. Vencido dicho período sin reclamación, el saldo quedará en condición de abandono.
+Si el Usuario no responde a las comunicaciones indicadas en el literal anterior, los fondos disponibles en su Billetera digital, tanto en dólares americanos como en SubasCoins, permanecerán en custodia durante doce (12) meses adicionales. Durante ese período podrá solicitar la regularización, reactivación o devolución conforme a las condiciones aplicables.
 
-**d.**  Toda cuenta que carezca de inicio de sesión por más de 18 meses consecutivos podrá ser dada de baja por causal de abandono y, de ser el caso, VMC Subastas podrá prescribir los SubasCoins de su Billetera de manera definitiva, como penalización por abandono de cuenta.
+Transcurrido el período de custodia sin solicitud ni comunicación del Usuario, VMC SUBASTAS podrá aplicar, cuando corresponda, el procedimiento de penalización por abandono establecido en el Título V, numeral 6, conforme a la normativa aplicable.
 
-**e.**  El titular de la cuenta podrá solicitar la eliminación voluntaria de su cuenta, excepto cuando: 
+**c.**  El titular de la cuenta podrá solicitar la eliminación voluntaria de su cuenta, excepto cuando:
 
 - Tiene consignaciones.
 - Tiene oportunidades de compra.
@@ -248,89 +265,91 @@ Todo usuario reconoce y acepta que:
 
 #### 2.1. Respecto al uso de su Billetera
 
-**a.**  Toda transacción y/u operación en VMC SUBASTAS se realizará a través de su Billetera, en SubasCoins y/o en US$ dólares americanos (Saldo).
+**a.**  Toda transacción y/u operación en VMC SUBASTAS se realizará a través de su Billetera, en SubasCoins y/o en US$ dólares americanos.
 
 **b.**  Para agregar fondos a su Billetera, podrá:
 
-- 
-Adquirir SubasCoins a través del Marketplace utilizando una tarjeta de crédito o débito u otros medios de pago habilitados, operación que podrá estar sujeta al cobro del "Fee por uso de pasarela", conforme a lo establecido en los presentes Condiciones y Términos.
-- 
-Realizar una recarga de saldo en US$ dólares americanos a través del Banco de Crédito del Perú mediante transferencia electrónica o depósito en ventanilla utilizando su C.U.U., mecanismo que se encuentra excluido del cobro del “Fee por uso de pasarela” por parte de SUBASTOP S.A.C.
+- Adquirir SubasCoins a través del Marketplace utilizando una tarjeta de crédito o débito u otros medios de pago habilitados, operación que podrá estar sujeta al cobro del "Fee por uso de pasarela", conforme a lo establecido en los presentes Condiciones y Términos.
+- Realizar una Recarga de dólares a través del Banco de Crédito del Perú mediante transferencia electrónica o depósito en ventanilla utilizando su C.U.U., mecanismo que se encuentra excluido del cobro del “Fee por uso de pasarela” por parte de SUBASTOP S.A.C.
 
-**c.**  Toda consignación será automáticamente retenida de su Billetera hasta finalizado el proceso “En vivo”.
+**c.**  Toda consignación será automáticamente retenida de su Billetera hasta finalizado el proceso “En vivo”, aceptado o rechazada la propuesta en una Oferta Negociable. En la Oferta Basic, la retención, liberación se rigen por los numerales 6.4.b y e y 11.4.b, que prevalecen para esa modalidad.
 
-**d.**  Toda consignación será automáticamente liberada a su Billetera, salvo se cumpla alguna de las condiciones señaladas en el Título IV, Numeral 4.
+**d.**  Toda consignación será automáticamente liberada a su Billetera, salvo se cumpla alguna de las condiciones señaladas en el Título IV, Numeral 4. En la Oferta Basic se aplica la regla especial del literal c precedente.
 
-**e.**  De incumplir las responsabilidades asumidas como participante, el monto consignado siempre será convertido a SubasCoins antes de ser liberado a su Billetera.
+**e.**  De incumplir las responsabilidades asumidas como participante, el monto consignado siempre será convertido a SubasCoins antes de ser liberado a su Billetera. En la Oferta Basic se aplica la regla especial del literal c precedente.
 
-**f.**  De ser habilitado como ganador, VMC SUBASTAS procederá a debitar de su Billetera la comisión por uso del servicio, detrayéndola automáticamente. Cuando el usuario carezca de fondos suficientes para cubrir el total de la comisión, se procederá a amortizar de manera parcial la deuda. 
+**f.**  Cuando el Usuario sea habilitado como Ganador de una oferta que contemple el cobro de comisión por uso del servicio, VMC SUBASTAS procederá a debitarla automáticamente de su Billetera.
 
-**g.**  Los cargos, comisiones, fees y penalidades se expresan en dólares americanos (US$). De tener fondos en billetera, SUBASTOP debitará el equivalente en SubasCoins (al valor referencial de US$ 1.00 por unidad) por el monto correspondiente al cargo indicado. En el caso que el usuario mantenga Saldo en US$ dólares americanos, este será convertido a SubasCoins al momento de hacerse efectivo el cobro.
+Si los fondos disponibles fueran insuficientes para cubrir la totalidad de la comisión, se debitará el importe disponible como pago parcial, quedando pendiente el saldo restante.
 
-**h.**  El usuario declara que los fondos utilizados para acceder a los servicios del MarketPlace tienen origen lícito, eximiendo de responsabilidad a VMC Subastas en caso contrario. 
+**g.**  Los cargos, comisiones, Fees y penalidades se expresan en dólares americanos (US$), salvo aquellos establecidos directamente en SubasCoins conforme a las condiciones de cada modalidad de oferta.
+
+Para efectuar los cobros correspondientes, SUBASTOP debitará de la Billetera del Usuario el importe aplicable en SubasCoins, considerando la equivalencia referencial de US$ 1.00 por 1 SubasCoin. Cuando el Usuario mantenga Dólares en Billetera, este podrá convertirse a SubasCoins al momento de realizarse el cobro.
+
+**h.**  El usuario declara que los fondos utilizados para acceder a los servicios del MarketPlace tienen origen lícito, eximiendo de responsabilidad a VMC Subastas en caso contrario.
 
 #### 2.2. Respecto a los SubasCoins
 
-**a.**  Los SubasCoins son créditos internos prepagados de uso exclusivo, cerrado y limitado dentro del Marketplace. Estos fondos no constituyen dinero electrónico, moneda, depósito bancario, instrumento financiero, instrumento de pago de propósito general ni medio de pago aceptado fuera del Marketplace. 
+**a.**  Los SubasCoins son créditos internos prepagados de uso exclusivo, cerrado y limitado dentro del Marketplace. Estos fondos no constituyen dinero electrónico, moneda, depósito bancario, instrumento financiero, instrumento de pago de propósito general ni medio de pago aceptado fuera del Marketplace.
 
 **b.**  La adquisición de SubasCoins es libre, voluntaria.
 
-**c.**  Los Subascoins no generan intereses y no son transferibles entre usuarios. 
+**c.**  Los Subascoins no generan intereses y no son transferibles entre usuarios.
 
 **d.**  Su valor referencial de un (1) SubasCoin equivalente a US$ 1.00 (Un dólar americano)
 
-**e.** Las operaciones realizadas mediante determinados medios de pago o pasarelas de pago electrónicas podrán estar sujetas al Fee por uso de pasarela según lo indicado en el Título IV, Numeral 2.2.3.
+**e.**  Las operaciones realizadas a través de determinados medios o pasarelas de pago podrán estar sujetas al Fee por uso de pasarela, conforme a lo establecido en el numeral IV.2.2.1 de las presentes Condiciones y Términos.
 
-**f** Todas las adquisiciones de SubasCoins, representan montos cargados a su(s) tarjeta(s) de crédito o débito como compras. Es responsabilidad de cada usuario asegurarse de verificar los montos detallados antes de ejecutar dichas operaciones.
+**f.**  Todas las adquisiciones de SubasCoins, representan montos cargados a su(s) tarjeta(s) de crédito o débito como compras. Es responsabilidad de cada usuario asegurarse de verificar los montos detallados antes de ejecutar dichas operaciones.
 
-**g** Los montos cargados a su(s) tarjeta(s) de crédito o débito por la adquisición de SubasCoins será realizada únicamente en US$ dólares americanos. Cualquier tasa de cambio, tarifa y/o cargo adicional aplicado es responsabilidad única de su banco o proveedor sin perjuicio del Fee por uso de pasarela informado por SUBASTOP S.A.C. durante este proceso.
+**g.**  Los montos cargados a su(s) tarjeta(s) de crédito o débito por la adquisición de SubasCoins será realizada únicamente en US$ dólares americanos. Cualquier tasa de cambio, tarifa y/o cargo adicional aplicado es responsabilidad única de su banco o proveedor sin perjuicio del Fee por uso de pasarela informado por SUBASTOP S.A.C. durante este proceso.
 
-**h** Se podrán compensar SubasCoins contra deudas existentes, vencidas y/o exigibles del Usuario.
+**h.**  Se podrán compensar SubasCoins contra deudas existentes, vencidas y/o exigibles del Usuario.
 
-**i** En caso de suspensión, auditoría o inhabilitación de cuenta, los SubasCoins podrán quedar temporalmente bloqueados hasta la resolución del proceso.
+**i.**  En caso de suspensión, auditoría o inhabilitación de la cuenta, los SubasCoins podrán quedar temporalmente retenidos, sin posibilidad de uso, hasta la resolución del proceso.
 
 ##### 2.2.1 Respecto al Fee por uso de pasarela
 
- **a.** El Fee por uso de pasarela equivale al 3.9% del valor de los SubasCoins adquiridos y será informado al usuario antes de confirmar la compra, mostrándose de manera clara y desagregada el importe total a pagar previo a la finalización de la transacción.
+**a.**  El Fee por uso de pasarela equivale al 3.9% del valor de los SubasCoins adquiridos y será informado al usuario antes de confirmar la compra, mostrándose de manera clara y desagregada el importe total a pagar previo a la finalización de la transacción.
 
-**b.** El usuario podrá visualizar el detalle del Fee por uso de pasarela y decidir libremente si desea continuar con la operación.
+**b.**  El usuario podrá visualizar el detalle del Fee por uso de pasarela y decidir libremente si desea continuar con la operación.
 
-**c.** Una vez que la transacción haya sido procesada y confirmada satisfactoriamente, el Fee por uso de pasarela no será reembolsable, salvo en los casos previstos por el artículo 97 del Código de Protección y Defensa del Consumidor, cuando corresponda la reversión de la operación o en aquellos casos atribuibles a fallas en el procesamiento del pago o del servicio brindado.
+**c.**  Una vez que la transacción haya sido procesada y confirmada satisfactoriamente, el Fee por uso de pasarela no será reembolsable, salvo en los casos previstos por el artículo 97 del Código de Protección y Defensa del Consumidor, cuando corresponda la reversión de la operación o en aquellos casos atribuibles a fallas en el procesamiento del pago o del servicio brindado.
 
-**d.** Asimismo, la operación podrá generar el comprobante de pago correspondiente, de conformidad con la normativa tributaria aplicable.
+**d.**  Asimismo, la operación podrá generar el comprobante de pago correspondiente, de conformidad con la normativa tributaria aplicable.
 
-**e.** SUBASTOP S.A.C. únicamente efectuará los cobros previamente informados al usuario durante el proceso de compra. Sin perjuicio de ello, las entidades financieras o proveedores de servicios de pago utilizados por el usuario podrían aplicar comisiones, intereses, tipos de cambio u otros conceptos vinculados a los servicios que dichas entidades brindan directamente, los cuales son determinados e informados por cada entidad conforme a sus propias condiciones.
+**e.**  SUBASTOP S.A.C. únicamente efectuará los cobros previamente informados al usuario durante el proceso de compra. Sin perjuicio de ello, las entidades financieras o proveedores de servicios de pago utilizados por el usuario podrían aplicar comisiones, intereses, tipos de cambio u otros conceptos vinculados a los servicios que dichas entidades brindan directamente, los cuales son determinados e informados por cada entidad conforme a sus propias condiciones.
 
 ##### 2.2.2. Devoluciones de SubasCoins
 
 **a.**  Para solicitudes de devolución de SubasCoins, el usuario titular de la cuenta deberá enviar una solicitud formal desde el correo electrónico registrado en la plataforma a la dirección: [email protected]
+
 Las solicitudes serán evaluadas en estricto cumplimiento del artículo 97 del Código de Protección y Defensa del Consumidor.
 
 **b.**  En caso la adquisición de SubasCoins se haya realizado dentro de los últimos doce (12) meses de ser aprobadas, el reembolso se efectuará al mismo medio de pago utilizado en la transacción original.
 
 **c.**  En caso la adquisición de SubasCoins tenga una antigüedad mayor a doce (12) meses, se aplicará un “Fee por devolución de SubasCoins”, equivalente a diez (10) SubasCoins, el cual será descontado del monto a devolver. En estos casos, el reembolso se realizará únicamente a cuentas bancarias que se encuentren a nombre del titular de la cuenta en la plataforma, las cuales deberán ser proporcionadas en la solicitud enviada por correo electrónico.
 
-**d.**  En caso el usuario solicite la devolución de Subascoins y estos provengan de fondos depositados como saldo en dólares y posteriormente convertidos a SubasCoins, VMC Subastas realizará la conversión de dichos SubasCoins nuevamente a saldo en dólares, para habilitar al usuario la gestión de su devolución a través de la devolución de saldo. Esta conversión no constituye por sí misma la devolución de los fondos; una vez realizada, el usuario deberá continuar con el flujo de devolución de saldo establecido por la plataforma aplicándose los requisitos, condiciones, plazos y fees correspondientes conforme a las presentes Condiciones y Términos.
+**d.**  En caso el usuario solicite la devolución de Subascoins y estos provengan de fondos depositados como Saldo en Dólares y posteriormente convertidos a SubasCoins, VMC Subastas realizará la conversión de dichos SubasCoins nuevamente a Saldo en Dólares, para habilitar al usuario la gestión de su devolución a través de la Devolución de Dólares. Esta conversión no constituye por sí misma la devolución de los fondos; una vez realizada, el usuario deberá continuar con el flujo de Devolución de Dólares establecido por la plataforma aplicándose los requisitos, condiciones, plazos y fees correspondientes conforme a las presentes Condiciones y Términos.
 
-#### 2.3. Respecto al saldo en US$ dólares americanos
+#### 2.3. Respecto al los Dólares en Billetera
 
-**a.**  La recarga de saldo en US$ dólares americanos realizado(s) se realiza a través del Banco de Crédito del Perú, usando su C.U.U. por medio de los canales digitales del BCP o por depósito en ventanilla.
+**a.**  La recarga de Dólares en Billetera se realiza a través del Banco de Crédito del Perú, usando su C.U.U. por medio de los canales digitales del BCP o por depósito en ventanilla.
 
-**b.**  Toda Recarga de saldo en US$ dólares americanos es un proceso automático que puede tomar hasta 24 horas hábiles en ser efectiva.
+**b.**  Toda Recarga de Dólares a la Billetera del usuario, se realiza en US$ dólares americanos y es un proceso automático que puede tomar hasta 24 horas hábiles en ser efectiva.
 
-**c.**  En cualquier momento, libre y voluntariamente, podrá utilizar su saldo en US$ dólares americanos disponibles en su Billetera para adquirir SubasCoins, siendo esta una operación inmediata e irreversible.
+**c.**  En cualquier momento, libre y voluntariamente, podrá utilizar sus Dólares de Billetera disponibles para adquirir SubasCoins, siendo esta una operación inmediata e irreversible.
 
-**d.**  Toda Recarga realizada hasta el 1 de enero del 2015 fue convertida a SubasCoins, debido a que estas operaciones fueron declaradas ventas finales.
+**d.**  Toda Recarga de dólares realizada hasta el 1 de enero del 2017 fue convertida a SubasCoins, debido a que estas operaciones fueron declaradas ventas finales.
 
-##### 2.3.1. Respecto a la devolución de saldo en US$ dólares americanos:
+##### 2.3.1. Respecto a la Devolución de Dólares:
 
-**a.**  Cuando solicite la devolución de saldo en US$ dólares americanos:
+**a.**  Cuando solicite la Devolución de Dólares:
 
-- Deberá ser realizada únicamente mediante un dispositivo desktop y completando el formulario de “Solicitud de devolución de saldo ubicado dentro del módulo “Billetera” segmento “Transacciones”.
+- Deberá ser realizada únicamente mediante un dispositivo desktop y completando el formulario de “Solicitud de devolución de dólares” ubicado dentro del módulo “Billetera” segmento “Transacciones”.
 - La devolución se realizará a una cuenta en dólares BCP o de cualquier entidad bancaria que se encuentre a nombre del titular o responsable de la cuenta registrada en el Marketplace.
-- En caso se requiera realizar la devolución de saldo en US$ a una cuenta bancaria de titularidad de un tercero, se deberá descargar el formato sea para persona natural o jurídica y adjuntarlo ya completo antes de enviar la solicitud.
-- Se le descontarán US$30.00 del saldo disponible por concepto de gastos administrativos inherentes a la operación.
-- El usuario perderá el total de puntos VMC acumulados.
+- En caso se requiera realizar la Devolución de Dólares a una cuenta bancaria de titularidad de un tercero, se deberá descargar el formato sea para persona natural o jurídica y adjuntarlo ya completo antes de enviar la solicitud.
+- Se le descontarán US$30.00 de los Dólares de Billetera por concepto de gastos administrativos inherentes a la operación.
 
 **b.**  La devolución podrá suspenderse temporalmente cuando se verifique alguna de las siguientes condiciones. VMC SUBASTAS informará al Usuario el motivo general de la suspensión y el mecanismo de subsanación, salvo restricción legal o riesgo de comprometer una revisión antifraude:
 
@@ -342,13 +361,13 @@ Las solicitudes serán evaluadas en estricto cumplimiento del artículo 97 del C
 - Tiene una calidad de riesgo usuario alto.
 - Carece de participaciones en la plataforma.
 
-**c.**  A fin de prevenir fraudes o el uso indebido de los medios de pago, VMC SUBASTAS podrá someter las solicitudes de devolución de saldo en US$ a un período de revisión de seguridad y requerir documentación que acredite la titularidad de los fondos y el origen de la recarga. VMC SUBASTAS se reserva el derecho de suspender temporalmente la devolución si detecta indicios razonables de vulneración a las presentes Condiciones y Términos, sin que ello implique la pérdida del derecho del Usuario sobre sus fondos.
+**c.**  A fin de prevenir fraudes o el uso indebido de los medios de pago, VMC SUBASTAS podrá someter las solicitudes de Devolución de Dólares a un período de revisión de seguridad y requerir documentación que acredite la titularidad de los fondos y el origen de la recarga. VMC SUBASTAS se reserva el derecho de suspender temporalmente la devolución si detecta indicios razonables de vulneración a las presentes Condiciones y Términos, sin que ello implique la pérdida del derecho del Usuario sobre sus fondos.
 
-**d.**  Si solicita la devolución de su saldo en US$ dólares americanos a una cuenta bancaria BCP, el plazo máximo para hacerse efectivo es de hasta siete (7) días hábiles. En el supuesto que haya solicitado el reembolso a una cuenta de otra entidad financiera, podría tomar hasta veintiún (21) días hábiles para hacerse efectivo.
+**d.**  Si solicita la Devolución de Dólares a una cuenta bancaria BCP, el plazo máximo para hacerse efectivo es de hasta siete (7) días hábiles. En el supuesto que haya solicitado el reembolso a una cuenta de otra entidad financiera, podría tomar hasta veintiún (21) días hábiles para hacerse efectivo.
 
 #### 2.4. Respecto a operaciones truncas y extornos
 
-**a.**  En caso aplique, toda devolución de la comisión a su Billetera asociado a un proceso trunco será realizada en SubasCoins, indistintamente si el proceso de compra se vio truncado por razones imputables al vendedor o al comprador.
+**a.**  Cuando corresponda la devolución de una comisión por un proceso de compra trunco, esta se abonará en SubasCoins a la Billetera del Usuario, conforme a las condiciones aplicables a cada modalidad de oferta.
 
 **b.**  Los extornos por cargos realizados a su(s) tarjeta(s) de crédito o débito podrán ser solicitados cuando la razón sea un error en el monto total cargado o una falla atribuible al procesamiento del pago por parte de VMC SUBASTAS o su pasarela, de conformidad con el artículo 97° del Código de Protección y Defensa del Consumidor.
 
@@ -358,28 +377,63 @@ Todo usuario reconoce y acepta que:
 
 #### 3.1. Respecto a las visitas
 
-**a.**   VMC Subastas coordinará únicamente la agenda del usuario titular de la cuenta, quien debe respetar el derecho del vendedor de limitar la capacidad de aforo y/o de acompañantes; así como el derecho de reprogramar y/o cancelar visitas previamente programadas por casos de fuerza mayor. Así mismo, cada vendedor cuenta con requisitos propios, que deben ser cumplidos, para habilitar el ingreso a sus instalaciones.
+**a.**  La coordinación y programación de visitas dependerá de la modalidad y de las condiciones establecidas en cada oferta, conforme a las siguientes disposiciones:
+
+**i.**  Visitas gestionadas por VMC SUBASTAS: En las Ofertas En Vivo y Negociables que contemplen la posibilidad de realizar visitas, VMC SUBASTAS gestionará su programación a través de la plataforma, conforme a las condiciones informadas en el detalle de cada oferta y a la disponibilidad establecida por el Vendedor.
+
+Las visitas serán programadas únicamente para el Usuario titular de la cuenta, quien deberá cumplir con los horarios, las restricciones y/o las medidas de seguridad y demás requisitos de ingreso establecidos por el Vendedor.
+
+El Vendedor podrá reprogramar o cancelar las visitas por causas de fuerza mayor o caso fortuito, debiendo comunicar oportunamente dicha circunstancia para facilitar su notificación al Usuario. VMC SUBASTAS no será responsable por las restricciones de acceso, reprogramaciones o cancelaciones atribuibles al Vendedor, sin perjuicio de las obligaciones que le correspondan por la gestión del servicio.
+
+ii. Visitas en Oferta Basic: Una vez concretada la Oferta y habilitado el SubasChat, el Ganador y el Vendedor serán responsables de coordinar directamente la fecha, horario y lugar de la visita e inspección del activo, conforme a las condiciones establecidas para esta modalidad.
+
+El Vendedor estará obligado a permitir la visita e inspección del activo, sin negarla ni condicionarla, debiendo colaborar con el Ganador para establecer condiciones razonables que permitan su realización. Asimismo, el Ganador deberá participar oportunamente en las coordinaciones y respetar los acuerdos establecidos para la visita.
+
+VMC SUBASTAS no interviene directamente en la programación ni ejecución de estas visitas, sin perjuicio de sus obligaciones respecto del funcionamiento del SubasChat, la atención de reportes y las demás responsabilidades que le correspondan por los servicios que presta.
 
 ### 4. CONSIGNACIÓN
 
-Todo usuario reconoce y acepta que:
+**a.**  Para participar en las ofertas publicadas en el Marketplace, deberá cumplir con los requisitos de Consignación y disponibilidad de fondos establecidos para cada modalidad, conforme a las condiciones informadas en el detalle de la oferta.
 
-**a.**  Para participar en las ofertas publicadas en el Marketplace u ofrecer oportunidades de compra en calidad de vendedor, deberá consignar de manera libre y voluntaria el monto solicitado.
+La participación es libre y voluntaria; sin embargo, cuando la modalidad requiera una Consignación, esta será obligatoria para habilitar la participación del Usuario.
 
-**b.**  Es su responsabilidad contar con los fondos necesarios en su Billetera para consignar.
+**b.**  Es responsabilidad del Usuario mantener en su Billetera los fondos suficientes y disponibles para efectuar las Consignaciones y cubrir los cargos que correspondan.
 
-**c.**  La consignación en ofertas con el tag "financiable" está limitada a usuarios de Riesgo Muy Bajo, a Regular, según lo contemplado en el Título IV, numeral 10. 
+Los fondos podrán mantenerse en dólares americanos (US$) o SubasCoins, considerando la equivalencia referencial de US$ 1.00 por 1 SubasCoin.
 
-**d.**  Con la consignación, expresa su aceptación y reconocimiento de las condiciones del ofrecimiento, declarando que:
+**c.**  La Consignación y los requisitos de disponibilidad de fondos se aplicarán según la modalidad de oferta:
 
-- Entiende que está participando para ganar la oportunidad de compra del activo.
-- Entiende que las imágenes, descripción y características de cada oferta son referenciales y ha sido orientado por VMC SUBASTAS a observar el activo ya sea de manera virtual o presencial antes de consignar.
-- Entiende que en caso la visita de inspección presencial o virtual estén deshabilitadas, participará bajo su propia voluntad y riesgo con la información referencial proporcionada. Todo vendedor ofrecer sus activos como están y donde están.
-- Ha leído y comprende el tipo de oferta y está de acuerdo con las variables y condiciones descritas en el detalle de la oferta.
-- Asume las responsabilidades como participante, descritas en Título IV. Numeral 8.
-- Que las Condiciones y Términos y las demás políticas establecidas por VMC SUBASTAS han sido puestas oportunamente en su conocimiento y se encuentra totalmente de acuerdo con estas.
+Ofertas En Vivo: Cuando la oferta requiera Consignación, el Usuario deberá contar con el importe solicitado y consignarlo para respaldar su participación en la subasta. El monto será retenido automáticamente de su Billetera y permanecerá indisponible hasta la finalización del proceso, conforme a las condiciones aplicables.
 
-**e.**  Los vendedores se reservan el derecho de restringir la consignación en sus ofertas a usuarios de riesgo alto o con los cuales se encuentren imposibilitados de contratar, según sus filtros internos y sin necesidad de informar de manera anticipada.
+Ofertas Negociables: El Usuario deberá realizar la Consignación correspondiente para habilitar el envío de sus propuestas al Vendedor. El importe exigido será el informado en el detalle de la oferta y quedará retenido en su Billetera hasta el final de las rondas de negociación, la aceptación o el rechazo de la propuesta, según corresponda.
+
+Oferta Basic: El Usuario podrá participar y enviar sus propuestas, siempre que mantenga un mínimo de 50 SubasCoins disponibles en su Billetera. Cuando se concrete la Oferta a su favor, VMC SUBASTAS cobrará únicamente el Fee de activación correspondiente a la categoría del bien, conforme al numeral IV.6.4.e.
+
+La retención, liberación y aplicación de las Consignaciones se realizará conforme a las condiciones establecidas para cada modalidad de oferta.
+
+**d.**  SubasPass: Los Usuarios que cuenten con un SubasPass activo podrán acceder a los beneficios de Consignación establecidos para este servicio, conforme a sus condiciones de uso y a las restricciones aplicables a cada modalidad de oferta.
+
+En la Oferta Basic, los Usuarios con SubasPass activo podrán participar con una Consignación de 0 SubasCoins, siempre que mantengan un mínimo de 50 SubasCoins disponibles en su Billetera para cubrir el Fee de activación correspondiente, el cual será debitado cuando se concrete la Oferta a su favor.
+
+**e.**  Al participar en una oferta y realizar la Consignación que corresponda, el Usuario declara que conoce y acepta las condiciones de participación, reconociendo expresamente que:
+
+Comprende que participa para obtener la oportunidad de compra del activo, sin que la Consignación garantice su adjudicación.
+
+Reconoce que las imágenes, descripciones y características de los activos tienen carácter referencial y que VMC SUBASTAS recomienda verificar su estado mediante las visitas o mecanismos de inspección disponibles antes de participar.
+
+Comprende que, cuando una oferta no contemple visitas o inspecciones presenciales o virtuales, decidirá participar voluntariamente considerando la información proporcionada y los riesgos asociados al estado del activo, el cual se ofrece en las condiciones y ubicación informadas. Esta disposición no limita los derechos ni las responsabilidades legalmente aplicables.
+
+Reconoce que, en Oferta Basic, el Ganador conserva el derecho de visitar e inspeccionar el activo antes de efectuar el pago, conforme a las condiciones establecidas para esta modalidad.
+
+Ha revisado y comprende el tipo de oferta en el que participa, sus condiciones, requisitos, restricciones y características informadas en el detalle de la publicación.
+
+Conoce las responsabilidades que asume como participante, conforme a las disposiciones aplicables a cada modalidad de oferta previstas en el Título IV.
+
+Declara que las presentes Condiciones y Términos y las demás políticas de VMC SUBASTAS han sido puestas oportunamente a su disposición para su conocimiento y aceptación.
+
+**f.**  Los Vendedores podrán restringir la Consignación y participación en sus ofertas a Usuarios clasificados con Riesgo Alto o con quienes se encuentren imposibilitados de contratar, conforme a sus criterios de evaluación y restricciones internas aplicables.
+
+**g.**  La Consignación en ofertas identificadas con el tag "Financiable" estará limitada a Usuarios clasificados desde Riesgo Muy Bajo hasta Riesgo Regular, conforme a las condiciones establecidas en el numeral IV.10 de las presentes Condiciones y Términos.
 
 ### 5. DESARROLLO DE LA OFERTA "EN VIVO"
 
@@ -403,11 +457,11 @@ Todo usuario interesado en participar en una oferta “En vivo”, reconoce y ac
 
 **c.**  Los participantes en sala podrán enviar bids según los montos indicados por el sistema.
 
-**d.**  Los bids sólo serán considerados válidos una vez que sean procesados y confirmados por el sistema. 
+**d.**  Los bids sólo serán considerados válidos una vez que sean procesados y confirmados por el sistema.
 
 **e.**  En caso el bid sea rechazado, el participante verá un mensaje en la sala.
 
-**f.**  Todas las ofertas "En Vivo" cuentan con precio reserva, a menos que se indique expresamente lo contrario en el detalle de la oferta. 
+**f.**  Todas las ofertas "En Vivo" cuentan con precio reserva, a menos que se indique expresamente lo contrario en el detalle de la oferta.
 
 **g.**  El Precio Reserva de la oferta podrá ser retirado durante el proceso "En Vivo".
 
@@ -442,6 +496,8 @@ Todo usuario interesado en iniciar una negociación en una oferta “Negociable�
 
 **b.**  Cada participante negociará directamente con el vendedor de la oferta, de manera individual, en busca de convenir por mutuo acuerdo, un valor de compra.
 
+**c.**  En la Oferta Basic se aplican las excepciones y los fondos disponibles previstos en el numeral 6.4.b.
+
 #### 6.2. Durante la negociación
 
 **a.**  Iniciará la negociación enviando una propuesta al vendedor, para lo cual deberá consignar el monto solicitado.
@@ -450,7 +506,7 @@ Todo usuario interesado en iniciar una negociación en una oferta “Negociable�
 
 **c.**  El vendedor, a su propia discreción, podrá realizar las siguientes acciones sobre la propuesta recibida:
 
-- Aceptar: Se cierran automáticamente todas las negociaciones que se encuentren activas, declarando como ganador al participante cuya propuesta fue aceptada.
+- Aceptar: Se cierran automáticamente todas las negociaciones que se encuentren activas, declarando como ganador al participante cuya propuesta fue aceptada. En la Oferta Basic, la aceptación y estos efectos se procesan únicamente con el Fee de activación cubierto conforme al numeral 6.4.e.
 - Rechazar: Se cierra automáticamente la negociación.
 - Contraproponer: Se mantiene la negociación activa.
 
@@ -464,26 +520,219 @@ Todo usuario interesado en iniciar una negociación en una oferta “Negociable�
 
 **h.**  El vendedor, bajo su propio criterio y/o responsabilidad, podrá aceptar la propuesta de cualquier participante indistintamente a los montos propuestos en otras negociaciones o el orden en el que fueron recibidas. El usuario declara aceptar las condiciones de perfeccionamiento de venta que establezca el vendedor.
 
-**i.**  La aceptación de una propuesta o contrapropuesta es irrevocable, salvo que se demuestre que existen circunstancias excepcionales, imputables exclusivamente a fallas en el servicio, que justifiquen revocar la propuesta realizada y presente a tal efecto las pruebas suficientes para acreditar tal hecho.
+**i.**  La aceptación de una propuesta o contrapropuesta es irrevocable, salvo que se demuestre que existen circunstancias excepcionales, imputables exclusivamente a fallas en el servicio, que justifiquen revocar la propuesta realizada y presente a tal efecto las pruebas suficientes para acreditar tal hecho. En la Oferta Basic se aplican además las eximentes y el procedimiento de los literales i y j del numeral 6.4.
 
 #### 6.3. Al cierre de la negociación
 
-**a.**  El resultado del proceso negociable estará sujeto a una posterior validación, a ser efectuada por SUBASTOP S.A.C, para asegurar el correcto desarrollo y la autenticidad del resultado.
+**a.**  El resultado del proceso negociable estará sujeto a una posterior validación, a ser efectuada por SUBASTOP S.A.C, para asegurar el correcto desarrollo y la autenticidad del resultado. En la Oferta Basic, esta validación es un control posterior de autenticidad y no suspende la activación del Chat de coordinación, conforme al numeral 6.4.a.
 
-**b.**  El vendedor podrá tomar hasta 10 días hábiles para evaluar al ganador, plazo en el que su consignación permanecerá retenida.
+**b.**  El vendedor podrá tomar hasta 10 días hábiles para evaluar al ganador, plazo en el que su consignación permanecerá retenida. En las Ofertas Basic no aplica plazo de evaluación del ganador; se rige por la vigencia de las negociaciones (numeral 6.4.c).
 
 **c.**  Se mostrarán los resultados en el detalle de la oferta, conforme a los siguientes parámetros:
 
 - El ganador, podrá ver el valor de compra negociado con el vendedor.
 - Los demás participantes visualizarán a la oferta como concretada.
 
+#### 6.4. Oferta Basic Negociable
+
+La Oferta Basic se desarrolla bajo la modalidad Negociable, sin proceso de habilitación del Ganador. Se rige por las condiciones generales de las Ofertas Negociables, salvo las disposiciones particulares establecidas para Oferta Basic, que prevalecerán en caso de diferencia.
+
+**a.**  Esta modalidad permite que el Comprador y el Vendedor negocien directamente el valor del activo mediante propuestas y contraofertas, conforme a las condiciones establecidas para las Ofertas Negociables.
+
+Una vez que ambas partes acepten un mismo valor y se efectúe el cobro del Fee de activación correspondiente, la Oferta se considerará concretada y VMC SUBASTAS habilitará el Chat de coordinación para continuar con el proceso de compraventa respectivo.
+
+Asimismo, se aplicarán las siguientes condiciones particulares:
+
+- No se otorgan Puntos VMC por el cumplimiento de la compraventa.
+- No se aplica la devolución de Consignaciones a las 23:59:59 prevista para Usuarios de Riesgo Alto en el numeral IV.10. Su liberación se realizará conforme a las condiciones del literal b.
+
+Las disposiciones particulares de los literales b e i prevalecerán sobre las reglas generales que resulten incompatibles, conforme a las excepciones previstas para Oferta Basic.
+
+**b.**  Para participar y enviar Propuestas en una Oferta Basic, el Comprador deberá contar inicialmente con un mínimo de 50 SubasCoins disponibles en su Billetera, independientemente de la categoría del bien.
+
+Cuando corresponda realizar una Consignación, se retendrá el importe informado en el detalle de la Oferta durante la negociación, sin que ello constituya un cobro. Los fondos retenidos forman parte del saldo utilizado para cumplir los requisitos de participación y no será necesario mantener otros 50 SubasCoins adicionales por dicha Consignación.
+
+Si la Oferta se concreta a su favor, el importe consignado se aplicará al pago del Fee de activación correspondiente a la categoría del bien y se liberará cualquier saldo restante.
+
+Los Usuarios con SubasPass activo o clasificados con Riesgo Muy Bajo podrán participar con una Consignación de 0 SubasCoins, siempre que mantengan el mínimo de 50 SubasCoins disponibles y no retenidos en su Billetera hasta que la Oferta se concrete a su favor. En ese momento, se debitará automáticamente únicamente el Fee de activación aplicable.
+
+Si la negociación finaliza sin concretarse a favor del Comprador, la Consignación será liberada conforme a las condiciones de esta modalidad.
+
+**c.**  Toda Propuesta o contraoferta tiene una vigencia de veinticuatro (24) horas.
+
+**d.**  El Vendedor puede aceptar, rechazar o contraofertar. Si rechaza, la negociación termina. Si contraoferta, el comprador puede aceptar, rechazar o contraofertar. El comprador no puede retirar una Propuesta, debe esperar su vencimiento, el rechazo o una contraoferta.
+
+**e.**  La Oferta Basic se concreta cuando ocurre cualquiera de las siguientes situaciones:
+
+- El Vendedor acepta una Propuesta del Comprador.
+- El Comprador acepta una contraoferta del Vendedor.
+- El Comprador acepta el valor Gana Ya.
+
+En todos los casos, la aceptación estará sujeta al cobro efectivo del Fee de activación correspondiente: 50 SubasCoins para vehículos y 10 SubasCoins para tecnología, electrodomésticos y línea blanca.
+
+Cuando el Comprador haya realizado una Consignación, el importe retenido se aplicará al pago del Fee de activación y se liberará cualquier saldo restante. Si participa sin Consignación, el cobro se efectuará directamente de los SubasCoins disponibles y no retenidos en su Billetera.
+
+El Comprador deberá cumplir con los requisitos de disponibilidad de fondos establecidos para participar hasta que la Oferta se concrete a su favor. Una vez cobrado el Fee de activación, no estará obligado a mantener el saldo mínimo exigido para participar en dicha Oferta.
+
+Si los fondos disponibles fueran insuficientes para completar el cobro del Fee de activación, la plataforma informará al Comprador que debe completar el importe requerido. Hasta que el cobro se procese satisfactoriamente, la Oferta no se considerará concretada.
+
+Confirmado el cobro, se cerrarán las demás negociaciones activas, se liberarán las Consignaciones correspondientes y se habilitará el SubasChat para que el Ganador y el Vendedor coordinen directamente la compraventa.
+
+Si coinciden dos aceptaciones, se procesará únicamente la primera registrada y confirmada por el sistema. La aceptación confirmada será irrevocable, salvo las excepciones previstas en las presentes Condiciones y Términos.
+
+La Oferta concretada no implica que el bien haya sido pagado, entregado ni transferido.
+
+**f.**  El Vendedor podrá establecer un valor Gana Ya al crear su Oferta Basic. Este valor permanecerá fijo durante la vigencia de la publicación y no podrá modificarse.
+
+Al establecerlo, el Vendedor se compromete a concretar la Oferta con el primer Comprador que acepte dicho valor y cubra satisfactoriamente el Fee de activación.
+
+El Comprador podrá negociar o utilizar Gana Ya, pero no ambas opciones simultáneamente sobre un mismo bien. Si su negociación termina por rechazo o vencimiento y la publicación continúa disponible, podrá volver a utilizar Gana Ya.
+
+La aceptación de Gana Ya estará sujeta al cobro del Fee de activación conforme al literal e.
+
+**g.**  Incumplimiento del Ganador. Se considerará incumplimiento del Ganador el desistimiento injustificado de la compraventa, así como la falta injustificada de respuesta o colaboración en las coordinaciones necesarias para continuar la compraventa dentro de los cinco (5) días calendario siguientes a la Oferta concretada, previa evaluación de las comunicaciones registradas y las circunstancias de cada caso. En tal supuesto, y una vez determinado el incumplimiento conforme al procedimiento establecido en el literal j del presente numeral, se aplicarán las siguientes consecuencias:
+
+(i) VMC SUBASTAS penalizará el Fee de activación previamente cobrado, salvo que corresponda su devolución por incumplimiento del Vendedor o por alguna otra causal prevista en las presentes Condiciones y Términos.
+
+(ii) El Ganador perderá setenta y cinco (75) Puntos VMC.
+
+(iii) Se aplicará la inhabilitación escalonada establecida en el Título V, numeral 4.c, considerando los supuestos de reincidencia.
+
+(iv) VMC SUBASTAS dejará sin efecto el estado de Oferta concretada en la plataforma, una vez determinada la responsabilidad del Ganador y notificada la decisión correspondiente.
+
+La publicación permanecerá guardada en el Garaje del Vendedor, quien podrá decidir libremente si desea republicar el activo, sin incurrir en un nuevo Fee por publicación. En caso de republicación, el activo podrá recibir nuevas Propuestas y, cuando corresponda, volver a contar con la opción Gana Ya.
+
+**h.**  Incumplimiento del Vendedor. Se considerará incumplimiento del Vendedor cuando incurra en cualquiera de los siguientes supuestos:
+
+(i) desista injustificadamente de la compraventa
+
+(ii) omita injustificadamente responder o colaborar en las coordinaciones necesarias para continuar la compraventa dentro de los cinco (5) días calendario siguientes a la Oferta concretada, previa evaluación de las comunicaciones registradas y las circunstancias de cada caso.
+
+(iii) no se encuentre en condiciones de vender el activo
+
+(iv) incumpla injustificadamente las condiciones acordadas para la compraventa.
+
+Una vez verificado el incumplimiento, y siempre que no resulte aplicable alguna de las excepciones previstas en el literal i, se procederá de la siguiente manera:
+
+- Se devolverá al Ganador el Fee de activación respectivo.
+- Se retirará la publicación del activo de la Plataforma.
+- Se descontarán al Vendedor setenta y cinco (75) Puntos VMC.
+- Se aplicará al Vendedor el régimen de inhabilitación escalonada establecido en el Título V, numeral 4.c, considerando las reglas de reincidencia previstas en dicho apartado.
+
+La devolución del Fee de activación al Ganador procederá aun cuando se acredite un incumplimiento independiente de este último, sin perjuicio de las consecuencias que pudieran corresponderle por su propia conducta, conforme a las presentes Condiciones y Términos.
+
+**i.**  No se aplicarán las consecuencias por incumplimiento previstas en los literales g y h cuando se acredite que la imposibilidad de cumplir las obligaciones derivadas de la Oferta concretada obedece a alguna de las siguientes circunstancias:
+
+(i) Caso fortuito o fuerza mayor: acontecimientos extraordinarios, imprevisibles e irresistibles, debidamente acreditados y no imputables a la parte afectada, que impidan el cumplimiento de la operación. Estos podrán comprender, según las circunstancias, la pérdida o el siniestro del activo, así como medidas judiciales o administrativas sobrevenidas que imposibiliten su venta.
+
+(ii) Falla imputable a VMC SUBASTAS: errores o fallas de la plataforma que hayan impedido el cumplimiento de las obligaciones correspondientes.
+
+(iii) Hecho determinante de un tercero o de la contraparte: circunstancias debidamente acreditadas, ajenas al control de la parte afectada y que hayan impedido el cumplimiento de sus obligaciones, siempre que no le sean imputables.
+
+En estos supuestos, no se aplicarán descuentos de Puntos VMC, Penalidades ni medidas de inhabilitación a la parte cuyo incumplimiento se encuentre debidamente justificado.
+
+Tratamiento de los Fees. Como regla general, los Fees correspondientes a servicios efectivamente prestados no serán reembolsables. En consecuencia, el Vendedor no recuperará el Fee por publicación y el Ganador no recuperará el Fee de activación, salvo en los siguientes casos:
+
+(a) Falla imputable a VMC SUBASTAS: Cuando VMC SUBASTAS retire una publicación por causas no atribuibles al Vendedor y/o cuando una falla en plataforma sea la causa que impida la operación, se devolverán al Vendedor y al Ganador los Fees que cada uno hubiera pagado por la publicación y la activación de la Oferta, respectivamente.
+
+(b) Incumplimiento justificado del Vendedor: cuando el Vendedor se encuentre comprendido en alguna de las excepciones previstas en el presente literal, se devolverá al Ganador el Fee de activación, sin que ello genere la devolución del Fee por publicación al Vendedor.
+
+La aplicación de estas excepciones estará sujeta a la evaluación de las circunstancias y de los medios probatorios correspondientes, conforme al procedimiento previsto en las presentes Condiciones y Términos.
+
+**j.**  En caso exista una inconformidad, se podrá abrir una Disputa. La Disputa se abre y se tramita a través de la plataforma, canal distinto del Chat de coordinación entre comprador y Vendedor. Antes de resolver o de aplicar medidas, VMC SUBASTAS notificará al Usuario, la Disputa abierta o el incumplimiento reportado. El Usuario puede presentar descargos y pruebas por ese mismo canal dentro de tres (3) días hábiles contados desde la notificación efectiva, ampliables razonablemente cuando se requieran pruebas. VMC SUBASTAS resuelve mediante decisión motivada y notificada dentro de cinco (5) días hábiles de vencido ese plazo.
+
+Las medidas previstas por incumplimiento se aplicarán una vez evaluados los hechos, los descargos y las pruebas presentadas, y notificada la decisión correspondiente.
+
+Hasta entonces, la Oferta mantendrá su estado de concretada y el Fee de activación previamente cobrado quedará sujeto a las devoluciones que correspondan conforme a las presentes Condiciones y Términos.
+
+La apertura de una Disputa no presume el incumplimiento de ninguna de las partes. VMC SUBASTAS evaluará las circunstancias, comunicaciones y pruebas presentadas antes de determinar las responsabilidades correspondientes.
+
+Este procedimiento no limita el derecho de los Usuarios a presentar reclamos mediante el Libro de Reclamaciones ni a acudir a las autoridades competentes.
+
+#### 6.5. Chat de coordinación
+
+El Chat de coordinación es de solo texto, se activa al concretarse la Oferta y su historial se conserva conforme al literal f.
+
+**a.**  El Chat de coordinación se activa exclusivamente después de una Oferta concretada, para que el Ganador y el Vendedor coordinen la compraventa del bien, pago, inspección, entrega, documentación y en el caso de vehículos, el proceso de transferencia.
+
+**b.**  El chat admite únicamente mensajes de texto; no admite adjuntos, archivos, imágenes ni documentos. Cada parte se identifica por su C.U.U. o alias de la plataforma, datos que se muestran automáticamente a la otra parte junto con los mensajes. Esa visualización automática no autoriza a los Usuarios a enviar o solicitar datos personales por el chat. VMC SUBASTAS provee la herramienta de comunicación y no suministra a la contraparte otros datos personales, salvo exigencia legal o de autoridad.
+
+**c.**  El Chat de coordinación de Oferta Basic deberá utilizarse exclusivamente para coordinar la visita, inspección, pago y entrega del bien, así como los trámites necesarios para formalizar la compraventa.
+
+Está prohibido enviar o solicitar datos personales propios o de terceros, como nombres, documentos de identidad, teléfonos, correos electrónicos o direcciones particulares. Se exceptúa únicamente la información sobre el lugar de visita, inspección o entrega del bien que las partes necesiten acordar.
+
+Asimismo, está prohibido compartir información de pago, números de cuentas bancarias, claves o datos de tarjetas, incluso cuando se requieran para identificar a las partes, emitir un cheque de gerencia o formalizar la compraventa.
+
+Cada Usuario será responsable de la veracidad de la información que comparta y del cumplimiento de estas restricciones.
+
+Condiciones de pago. Las partes deberán respetar los siguientes medios y condiciones, según el tipo de bien:
+
+- Vehículos: El pago se realizará exclusivamente mediante cheque de gerencia, entregado en la notaría acordada por las partes, después de la visita e inspección del vehículo.
+- Tecnología, electrodomésticos y línea blanca: El pago se realizará contra entrega, después de verificar físicamente el bien. Las partes podrán acordar mediante el chat si utilizarán efectivo, billetera digital o transferencia bancaria, sin compartir datos de pago por dicho canal. Estos deberán facilitarse directamente al momento de la entrega.
+
+**d.**  Conductas no permitidas. Durante el uso del Chat de coordinación de Oferta Basic, queda prohibido:
+
+- Utilizar lenguaje ofensivo, amenazar, acosar o suplantar la identidad de otros Usuarios.
+- Enviar o solicitar datos personales o información de pago, salvo las excepciones expresamente permitidas para coordinar la visita, inspección o entrega del bien.
+- Solicitar, efectuar o recibir pagos que incumplan los medios y condiciones establecidos para cada tipo de bien, conforme al numeral IV.6.5.j.
+- Negarse a permitir la visita, inspección o verificación física del bien, conforme a las obligaciones aplicables al Vendedor.
+- Compartir enlaces maliciosos, publicidad, mensajes no solicitados (spam) u ofrecer activos fuera de la plataforma.
+- Utilizar la información de la contraparte para fines comerciales, ajenos a la operación o realizar cualquier actividad ilícita.
+
+La solicitud de pagos no autorizados o anticipados por parte del Vendedor, así como su negativa a permitir la inspección o verificación física del bien, constituye una falta grave conforme al numeral V.7.b.
+
+Cuando el Comprador efectúe un pago contrario a las condiciones establecidas, se aplicarán las reglas sobre Disputas del numeral IV.6.4.j, sin que ello genere por sí solo una sanción sobre su cuenta. Esta excepción no comprende otras infracciones independientes.
+
+Las medidas correspondientes se aplicarán conforme al Título V, previa comunicación al Usuario y oportunidad de presentar sus descargos.
+
+**e.**  VMC SUBASTAS no revisa los mensajes del SubasChat entre comprador y Vendedor de forma rutinaria. Accede al historial del chat únicamente cuando una parte abre una Disputa a través de la plataforma, cuando existe un reclamo o queja, o por requerimiento de autoridad competente o de prevención de fraude conforme al Título VI, numeral 4, o cuando VMC SUBASTAS detecta una anomalía, entendida como una señal objetiva de fraude, de incumplimiento del literal d o de uso indebido del chat, y solo para verificar el caso. El acceso corresponde únicamente al personal encargado y se limita a lo necesario para el caso y queda registrado.
+
+**f.**  Los mensajes se conservan visibles en plataforma del usuario comprador y vendedor por siete (7) días calendario desde la Oferta concretada, plazo en que las partes validan el cumplimiento del acuerdo y pueden abrir una Disputa. Es el plazo ordinario de conservación del historial y no limita ni extingue el derecho de las partes a reclamar o a acudir al Libro de Reclamaciones o a la autoridad. Si hay una Disputa o un reclamo abierto, o se encuentra en trámite un procedimiento por incumplimiento reportado conforme al literal j del numeral 6.4, los mensajes se conservan hasta su resolución, con un máximo de seis (6) meses desde la Oferta concretada, salvo necesidad de una ampliación de este plazo o el requerimiento de autoridad competente. Cumplido el plazo que corresponda, podrán ser archivados o eliminados.
+
+**g.**  La compraventa se perfecciona exclusivamente entre comprador y Vendedor. VMC SUBASTAS, no es parte del contrato de compraventa, sin perjuicio de su responsabilidad por el funcionamiento y la seguridad del chat.
+
+**h.**  VMC SUBASTAS recomienda a los Usuarios adoptar las siguientes medidas antes de realizar el pago, según el tipo de bien:
+
+- Vehículos: Verificar la identidad del Vendedor, la titularidad y documentación del vehículo, mediante consultas en SUNARP u otros medios disponibles, así como inspeccionar su estado antes de efectuar el pago.
+- Tecnología, electrodomésticos y línea blanca: Verificar al momento de la entrega que el bien corresponda a las características publicadas y funcione correctamente. En el caso de celulares, comprobar además que el IMEI no se encuentre reportado como sustraído, perdido o bloqueado, mediante los canales de consulta de OSIPTEL.
+
+**i.**  El Ganador y el Vendedor deberán mantener la confidencialidad de sus comunicaciones y utilizar el Chat de coordinación de Oferta Basic para acordar y registrar las gestiones necesarias para la compraventa, incluyendo la visita, inspección, pago y entrega del bien, según corresponda.
+
+Las coordinaciones deberán realizarse exclusivamente por este canal, sin intercambiar datos de contacto ni trasladar las conversaciones a medios externos. Esto permitirá a VMC SUBASTAS realizar el seguimiento de la operación y contar con información para atender posibles Disputas.
+
+Esta restricción no impide realizar las visitas, inspecciones, entregas, gestiones bancarias o trámites notariales necesarios para concretar la compraventa, conforme a las condiciones de Oferta Basic.
+
+Asimismo, queda prohibido proporcionar información falsa, ocultar deliberadamente hechos relevantes o simular que una operación no se realizó. Estas conductas podrán ser sancionadas conforme al Título V, previa comunicación y oportunidad de presentar descargos.
+
+Lo anterior no limita el derecho de los Usuarios a recibir asesoramiento, presentar reclamos, acudir a las autoridades competentes o ejercer sus derechos conforme a ley.
+
+**j.**  Una vez concretada la Oferta Basic, el Ganador y el Vendedor serán responsables de coordinar y realizar directamente la compraventa, conforme a las siguientes condiciones:
+
+**i.**  Vehículos: El Ganador tendrá derecho a visitar e inspeccionar el vehículo antes de efectuar el pago y formalizar la compraventa. El Vendedor deberá permitir dicha inspección, sin negarla ni condicionarla, y entregar el vehículo en las condiciones informadas en la publicación.
+
+El pago se realizará exclusivamente mediante cheque de gerencia, entregado en la notaría acordada por las partes, donde se formalizará la transferencia de propiedad. El Vendedor no podrá solicitar ni recibir pagos por otros medios ni antes de la inspección, y el Comprador tampoco podrá efectuarlos.
+
+ii. Tecnología, electrodomésticos y línea blanca: El Ganador deberá verificar presencialmente, al momento de la entrega, que el bien corresponda a lo publicado, funcione correctamente e incluya los accesorios declarados. El Vendedor deberá permitir esta verificación y entregar el bien en las condiciones ofrecidas.
+
+El pago se realizará únicamente contra entrega y después de la verificación física, mediante el medio acordado por las partes. El Vendedor no podrá solicitar ni recibir pagos anticipados, ni el Comprador efectuarlos. No se requiere formalización notarial.
+
+iii. Incumplimiento de las condiciones de pago: Si el Comprador realiza un pago contrario a las condiciones anteriores, asumirá los riesgos directamente derivados de dicha actuación, sin que ello genere por sí solo una sanción sobre su cuenta ni implique la pérdida automática de su derecho a presentar una Disputa.
+
+VMC SUBASTAS evaluará las circunstancias, pruebas y responsabilidades de cada parte conforme al procedimiento de Disputas. La presentación de una Disputa no garantiza un resultado favorable ni convierte a VMC SUBASTAS en garante del pago o del estado del bien.
+
+Cuando el Vendedor solicite pagos no autorizados o anticipados, incurrirá en una falta grave conforme al numeral V.7.b, sin perjuicio de las demás responsabilidades aplicables.
+
+iv. Disputas y derechos del Usuario: Cualquiera de las partes podrá abrir una Disputa conforme al numeral IV.6.4.j. VMC SUBASTAS podrá recibir reportes, investigar los hechos y aplicar las medidas que correspondan, incluido el procedimiento sancionador contra el Vendedor y la devolución del Fee de activación al Ganador cuando proceda.
+
+Estas disposiciones no limitan el derecho de los Usuarios a presentar reclamos ante VMC SUBASTAS o acudir a las autoridades competentes.
+
 ### 7. PROCESO DE HABILITACIÓN
 
-Todo usuario reconoce y acepta que la habilitación brinda la capacidad de iniciar el proceso de compra del activo, cuya oportunidad fue ganada por un participante de una Oferta “En Vivo” o “Negociable”.
+Todo usuario reconoce y acepta que la habilitación brinda la capacidad de iniciar el proceso de compra del activo, cuya oportunidad fue ganada por un participante de una Oferta “En Vivo” o “Negociable”, exceptuando la Oferta Basic, que se rige por los numerales 6.4 y 6.5.
 
 ### 8. RESPONSABILIDADES DE LOS USUARIOS
 
-Todo usuario reconoce y acepta que:
+Todo usuario reconoce y acepta que: Los numerales 8.1 y 8.2 no se aplican a la Oferta Basic, cuyas responsabilidades y consecuencias se regulan en los numerales 6.4 y 6.5. En particular, no se le aplica la comisión, el Fee de habilitación ni la penalidad porcentual previstos para los procesos de habilitación.
 
 #### 8.1. Respecto a sus responsabilidades al consignar
 
@@ -501,15 +750,15 @@ Todo usuario reconoce y acepta que:
 
 **c.**  En caso de ser una oferta sin comisión, la penalidad será igual al 7.5% del valor de habilitación.
 
-**d.**   Deberá adjuntar los documentos requeridos por el vendedor a través del módulo “Tu Actividad”.
+**d.**  Deberá adjuntar los documentos requeridos por el vendedor a través del módulo “Tu Actividad”.
 
-**e.**  El monto de la comisión por uso del servicio podrá ser un valor fijo (con un mínimo de US$ 50.00, aplicable en caso el cálculo porcentual arroje una cifra menor) o un monto calculado sobre el valor de compra de cada oferta, según el porcentaje aplicable que se indicará en el detalle de la misma. Los cobros por concepto de comisión y fee de habilitación (en caso aplique según el detalle de la oferta) se registran y exigen en SubasCoins. En caso de contar con saldo disponible en dólares (US$), el sistema realizará la conversión automática a SubasCoins para efectuar el pago de manera exitosa.
+**e.**  El monto de la comisión por uso del servicio podrá ser un valor fijo (con un mínimo de US$ 50.00, aplicable en caso el cálculo porcentual arroje una cifra menor) o un monto calculado sobre el valor de compra de cada oferta, según el porcentaje aplicable que se indicará en el detalle de esta. Los cobros por concepto de comisión y fee de habilitación (en caso aplique según el detalle de la oferta) se registran y exigen en SubasCoins. En caso de contar con Dólares en Billetera, el sistema realizará la conversión automática a SubasCoins para efectuar el pago de manera exitosa.
 
 **f.**  Estará imposibilitado de endosar o transferir la titularidad o su derecho sobre la oportunidad de compra de la oferta a terceros.
 
 **g.**  Una vez pagada la comisión, el ganador habilitado recibirá las instrucciones de pago brindadas por el vendedor, las que deberá seguir dentro de los plazos detallados.
 
-**h.**  El vendedor se reserva el derecho de solicitar al ganador habilitado cualquier documento(s) y/o dato(s) adicional(es) que estime conveniente, y de incumplir lo solicitado podrá ceder la condición de ganador. 
+**h.**  El vendedor se reserva el derecho de solicitar al ganador habilitado cualquier documento(s) y/o dato(s) adicional(es) que estime conveniente, y de incumplir lo solicitado podrá ceder la condición de ganador.
 
 **i.**  El pago del valor de compra debe ser bancarizado, utilizando los canales bancarios detallados por el vendedor y siempre se deberá efectuar en una sola operación.
 
@@ -527,21 +776,21 @@ Todo usuario reconoce y acepta que:
 
 **a.**  SubasPass es una suscripción, que actúa como pase VIP en VMC Subastas.
 
-**b.** El beneficio de SubasPass consiste en la facultad de participar en todas las subastas de plataforma consignando 0 SubasCoins, siempre que la cuenta del Usuario se encuentre habilitada y libre de deuda y/o bloqueos por parte del vendedor.
+**b.**  El beneficio de SubasPass consiste en la facultad de participar en las subastas “En Vivo” y “Negociable” de plataforma consignando 0 SubasCoins, siempre que la cuenta del Usuario se encuentre habilitada y libre de deuda y/o bloqueos por parte del vendedor. En la Oferta Basic, este beneficio supone un mínimo de 50 SubasCoins disponibles en billetera al momento de consignar para el cobro respectivo del Fee de activación correspondiente.
 
 **c.**  En caso el Usuario incurra en incumplimientos que generen deuda o la inhabilitación de su cuenta, el beneficio de SubasPass quedará inaccesible hasta que regularice su situación.
 
-**d.**  La vigencia de la suscripción dependerá del tipo de pase adquirido, pudiendo ser esta: mensual (30 días) trimestral (90 días), semestral (180 días) y/o anual (365 días) desde su contratación. Los Usuarios podrán renovar SubasPass una vez vencida la suscripción, bajo las condiciones vigentes al momento de la renovación. 
+**d.**  La vigencia de la suscripción dependerá del tipo de pase adquirido, pudiendo ser esta: mensual (30 días) trimestral (90 días), semestral (180 días) y/o anual (365 días) desde su contratación. Los Usuarios podrán renovar SubasPass una vez vencida la suscripción, bajo las condiciones vigentes al momento de la renovación.
 
 **e.**  La compra del SubasPass podrá ser objeto de devolución siempre y cuando esta se haya realizado por error o cuando VMC SUBASTAS no haya prestado el servicio conforme a lo contratado. Una vez que el Usuario haga uso efectivo del beneficio de participación sin consignación durante la vigencia del pase, la prestación se considerará iniciada a solicitud expresa del Usuario, conforme a las excepciones legales aplicables, por lo que carecerá de cancelación anticipada, independientemente de que el Usuario deje de usar el servicio antes de su vencimiento.
 
 ### 10. POLÍTICA DE PUNTOS Y CATEGORÍAS DE RIESGO USUARIO
 
-Todo usuario reconoce y acepta que VMC SUBASTAS evalúa la actividad de los usuarios en plataforma, asignándoles calificación según su comportamiento como usuario.
+Todo usuario reconoce y acepta que VMC SUBASTAS evalúa la actividad de los usuarios en plataforma, asignándoles calificación según su comportamiento como participante y/o ganador habilitado. Exceptuando la Oferta Basic, en la cual no se otorgan Puntos VMC.
 
 **a.**  Existen 4 categorías de riesgo según su comportamiento en el Marketplace las categorías y sus reglas correspondientes son las siguientes:
 
-i. Riesgo Regular. - de 0 y 149 Puntos.
+**i.**  Riesgo Regular. - de 0 y 149 Puntos.
 
 - Todo usuario inicia en esta categoría.
 - En esta categoría se asignan 2 Puntos por participación y 15 Puntos por cumplir sus responsabilidades como ganador habilitado.
@@ -563,19 +812,21 @@ iv. Riesgo Alto. - Todo puntaje negativo.
 - Solo puede consignar en SubasCoins.
 - Toda consignación será devuelta a su billetera a las 23:59:59 horas del mismo día del proceso “En Vivo”.
 
-**b.** Los Puntos VMC son de carácter intransferible y tienen una vigencia de 12 meses, momento en el que expiran.
+**b.**  Los Puntos VMC son de carácter intransferible y tienen una vigencia de 12 meses, momento en el que expiran.
 
-**c.** Podrá mejorar su categoría de riesgo canjeando SubasCoins por Puntos VMC.
+**c.**  Podrá mejorar su categoría de riesgo canjeando SubasCoins por Puntos VMC.
 
-**d.** El canje de Puntos VMC es una operación final y definitiva, a ser realizada solo con SubasCoins, en donde cada Punto VMC equivale a 1 SubasCoin para estos efectos.
+**d.**  El canje de Puntos VMC es una operación final, a ser realizada solo con SubasCoins, en donde cada Punto VMC equivale a 1 SubasCoin para estos efectos.
 
-**e.** Los usuarios que cuenten con SubasPass vigente y su cuenta se encuentra habilitada y sin deuda podran podrá participar sin necesidad de consignación.
+**e.**  Los usuarios que cuenten con SubasPass vigente y su cuenta se encuentra habilitada y sin deuda podrá participar sin necesidad de consignación.
+
+**f.**  En la modalidad Oferta Basic no se otorgan Puntos VMC por participar ni por cumplir las responsabilidades derivadas de una Oferta concretada. Sin embargo, los incumplimientos del Ganador o del Vendedor podrán generar el descuento de Puntos VMC, conforme a lo establecido en los literales g y h del numeral IV.6.4 de las presentes Condiciones y Términos.
 
 ### 11. PUBLICACIÓN Y REPUBLICACIÓN DE UNA OFERTA
 
 #### 11.1. Respecto a la publicación
 
-**a.**  El proceso de publicación inicia con el diseño de la oferta, en la que recibe información brindada por el vendedor, como: 
+**a.**  El proceso de publicación inicia con el diseño de la oferta, en la que recibe información brindada por el vendedor, como:
 
 - i. Descripción del activo
 - ii. Condiciones del activo
@@ -586,44 +837,137 @@ iv. Riesgo Alto. - Todo puntaje negativo.
 
 - i. Precio Base, en caso de una oferta “En Vivo".
 - ii. Precio de reserva, en caso de una oferta “En Vivo".
-- ii. GanaYa (variable opcional) aplicable a una oferta “En Vivo" o “Negociable”.
-- iii. Financiable (variable opcional), aplicable a las ofertas de MITSUI AUTO FINANCE (MAF) según lo descrito en el Capítulo IV, Numeral 9.
+- iii. GanaYa (variable opcional) aplicable a una oferta “En Vivo" o “Negociable”. En la Oferta Basic, esta variable se rige por el numeral 6.4.f.
+- iv. Financiable (variable opcional), aplicable a las ofertas de MITSUI AUTO FINANCE (MAF).
 
 #### 11.2. Respecto a la publicación de particulares
 
-**a.** Podrán solicitar la publicación de activos en la plataforma VMC Subastas todas las personas naturales o jurídicas que completen satisfactoriamente el formulario de publicación habilitado en plataforma para tal fin y realicen el pago correspondiente de veinticinco (25) SubasCoins por concepto de “Fee por publicación”.
+**a.**  Podrán solicitar la publicación de activos en la plataforma VMC Subastas todas las personas naturales o jurídicas que tengan una cuenta Basic y completen satisfactoriamente el formulario de publicación habilitado en plataforma para tal fin y realicen el pago correspondiente de veinticinco (25) SubasCoins para el caso de vehículos y de diez (10) SubasCoins en el caso de otros activos por concepto de “Fee por publicación”
 
-**b.** El pago de este Fee por publicación otorga el derecho a mantener el activo publicado en VMC Subastas. La oferta podrá ser republicada sin costos adicionales hasta que ocurra cualquiera de los siguientes eventos:
+El Fee por publicación constituye la contraprestación económica que el Usuario Basic abona a VMC SUBASTAS por la activación, exhibición, alojamiento y disponibilidad de la publicación de su activo en el Marketplace a través del perfil de SubasCars. Esto no implica que VMC SUBASTAS adquiera la propiedad o posesión del activo, ni que asuma la condición de Vendedor o las obligaciones propias de la compraventa. VMC SUBASTAS mantiene su condición de prestador del servicio de intermediación digital, sin perjuicio de las responsabilidades que legalmente le correspondan por los servicios que presta directamente.
+
+El Fee por publicación se cobra y debita de la Billetera del Usuario al confirmar su solicitud de publicación. A partir de ese momento, VMC SUBASTAS inicia la revisión y gestión interna necesarias para activar la publicación del activo en el Marketplace. El Fee se devenga con dicha confirmación, sin perjuicio de las causales de devolución previstas en las presentes Condiciones y Términos y de los derechos reconocidos al Usuario por la normativa aplicable.
+
+El pago del Fee por publicación no garantiza que el activo reciba propuestas, genere interés de terceros, alcance un precio determinado o llegue a venderse. En consecuencia, no procede su devolución por el solo desistimiento del Vendedor, la ausencia de propuestas o la falta de concreción de la compraventa, sin perjuicio de las causales de devolución previstas en estas Condiciones y Términos y de los derechos que correspondan al Usuario conforme a la normativa aplicable.
+
+**b.**  El pago del Fee de publicación otorga el derecho a mantener el activo publicado en VMC Subastas. La oferta podrá ser republicada sin costos adicionales hasta que ocurra cualquiera de los siguientes eventos:
 
 - El activo sea vendido.
 - El propietario solicite expresamente el retiro del activo de la plataforma.
 - La publicación sea retirada por incumplimiento de las presentes condiciones o de las políticas de la plataforma.
 
-**c.** Todos los activos ingresados mediante el formulario de publicación para particulares serán publicados dentro de la plataforma bajo el perfil comercial SubasCars, sin que ello implique transferencia de propiedad, posesión, representación legal o responsabilidad sobre el activo por parte de SUBASTOP S.A.C. o VMC Subastas.
+El Vendedor podrá corregir o actualizar la información de su publicación sin costo adicional, respetando las condiciones de la Oferta Basic y el valor Gana Ya establecido, el cual no podrá modificarse durante la vigencia de la publicación.
 
-**d.** El usuario que solicita la publicación declara que la información proporcionada respecto del activo es verdadera, exacta, vigente y suficiente para su correcta identificación y comercialización. Será de su exclusiva responsabilidad cualquier error, omisión, inconsistencia, inexactitud o falsedad en la información suministrada, incluyendo, pero sin limitarse a características técnicas, estado de conservación, documentación, titularidad, gravámenes, afectaciones o cualquier otro dato relacionado con el activo.
+**c.**  Todos los activos ingresados mediante el formulario de publicación para particulares serán publicados dentro de la plataforma bajo el perfil comercial SubasCars, sin que ello implique transferencia de propiedad, posesión, representación legal o responsabilidad sobre el activo por parte de SUBASTOP S.A.C. o VMC Subastas. Todas las Ofertas Basic de Usuarios particulares se exhiben exclusivamente bajo el perfil comercial de SubasCars; el Vendedor conserva la propiedad y la responsabilidad por la información que proporciona, sin perjuicio de las responsabilidades propias de VMC SUBASTAS.
 
-**e.** VMC Subastas actúa únicamente como proveedor de servicios tecnológicos e intermediación digital para la publicación y promoción de oportunidades de venta, por lo que no verifica ni garantiza la exactitud de la información proporcionada por el propietario del activo.
+**d.**  El usuario que solicita la publicación declara que la información proporcionada respecto del activo es verdadera, exacta, vigente y suficiente para su correcta identificación y comercialización. Será de su exclusiva responsabilidad cualquier error, omisión, inconsistencia, inexactitud o falsedad en la información suministrada, incluyendo, pero sin limitarse a características técnicas, estado de conservación, documentación, titularidad, gravámenes, afectaciones o cualquier otro dato relacionado con el activo.
 
-**f.** La publicación de un activo no garantiza su venta, ni la obtención de un valor mínimo determinado, siendo responsabilidad exclusiva del propietario evaluar y aceptar las condiciones económicas resultantes del proceso.
+**e.**  VMC Subastas actúa únicamente como proveedor de servicios tecnológicos e intermediación digital para la publicación y promoción de oportunidades de venta, por lo que no verifica ni garantiza la exactitud de la información proporcionada por el propietario del activo. En la Oferta Basic y el AVT, lo anterior no excluye ni limita la responsabilidad de VMC SUBASTAS por la información que ella misma verifique y publique ni por sus servicios propios o por dolo o culpa.
 
-**g.** En caso de concretarse exitosamente la venta del activo, VMC Subastas no cobrará al vendedor ningún fee, comisión o porcentaje adicional sobre el valor de venta, manteniéndose como único costo asociado al servicio el pago inicial de publicación indicado en el presente apartado, salvo que se informe expresamente lo contrario para servicios adicionales contratados por el usuario.
+**f.**  La publicación de un activo no garantiza su venta, ni la obtención de un valor mínimo determinado, siendo responsabilidad exclusiva del propietario evaluar y aceptar las condiciones económicas resultantes del proceso.
 
-**h.** VMC Subastas se reserva el derecho de rechazar, suspender o retirar publicaciones que contengan información falsa, incompleta, engañosa, contraria a la ley, a las presentes condiciones o que puedan afectar la seguridad, transparencia o correcta operación de la plataforma.
+**g.**  En caso de concretarse exitosamente la venta del activo, VMC Subastas no cobrará al vendedor ningún fee, comisión o porcentaje adicional sobre el valor de venta, manteniéndose como único costo asociado al servicio el pago inicial de publicación indicado en el presente apartado, salvo que se informe expresamente lo contrario para servicios adicionales contratados por el usuario. En la Oferta Basic no se cobra al Vendedor comisión ni porcentaje sobre la venta; el Fee de activación corresponde al Ganador y no constituye comisión sobre el valor de venta.
+
+**h.**  VMC Subastas se reserva el derecho de rechazar, suspender o retirar publicaciones que contengan información falsa, incompleta, engañosa, contraria a la ley, a las presentes condiciones o que puedan afectar la seguridad, transparencia o correcta operación de la plataforma.
 
 #### 11.3. Respecto a la republicación
 
 **a.**  VMC SUBASTAS podrá determinar la republicación de una oferta por las siguientes razones:
 
-- Cuando la oferta sea declarada desierta.
-- Cuando se detecte falla que afecte el Marketplace durante el desarrollo del proceso.
-- Toda falla será debidamente comprobada y comunicada a los participantes del proceso o los procesos afectados.
-- Cuando realizada la validación o la auditoría del proceso se detectan vicios que afectan su correcto desarrollo y/o la autenticidad.
-- Cualquier otra razón que afecte o perturbe las condiciones necesarias para el inicio o el desarrollo de una oferta "En Vivo", especialmente cuando sea imposible garantizar el tratamiento imparcial y general a todos los participantes.
+i) Cuando la oferta sea declarada desierta.
 
-**b.**  De verificarse los supuestos (ii), (iii), o (iv), la oferta se declarará desierta y se podrá realizar un nuevo ofrecimiento, para otra fecha. En este nuevo ofrecimiento podrán participar todos los usuarios conforme a lo señalado en el Título IV.
+ii) Cuando una Oferta Basic concretada quede sin efecto por incumplimiento del Ganador, conforme al numeral 6.4.g del Título IV. En este caso, el Vendedor podrá republicarla desde su Garaje, sin pagar un nuevo Fee por publicación.
 
-**c.**  De verificarse el supuesto (i) en el caso de una oferta "En Vivo", se reprogramará el proceso y sólo podrán acceder aquellos usuarios conectados a la sala al momento que se interrumpió el proceso "En Vivo", ya sea por una falla técnica fortuita o porque concluyó insatisfactoriamente. Asimismo, teniendo en consideración que la reprogramación se debe a una falla técnica fortuita, VMC SUBASTAS podrá reconocer los bids válidos realizados hasta el momento en el que se interrumpió el proceso "En Vivo", el cual se iniciará con el último bid válido registrado en el momento que se detectó la falla en el sistema. En el caso de que el vendedor decida retractarse, se liberarán todas las consignaciones asociadas a la oferta.
+iii) Cuando se detecte una falla que afecte el Marketplace durante el desarrollo del proceso, la cual será debidamente comprobada y comunicada a los participantes afectados.
+
+iv) Cuando, durante la validación o auditoría del proceso, se detecten irregularidades que afecten su correcto desarrollo o autenticidad.
+
+v) Por cualquier otra razón que afecte las condiciones necesarias para el inicio o desarrollo de una Oferta En Vivo, especialmente cuando no sea posible garantizar un trato imparcial a todos los participantes.
+
+**b.**  De verificarse los supuestos (i), (iii), (iv) o (v), VMC SUBASTAS podrá declarar desierta la oferta y realizar un nuevo ofrecimiento, conforme a las condiciones aplicables a cada modalidad. En este nuevo ofrecimiento podrán participar todos los Usuarios habilitados, salvo lo previsto en el literal c.
+
+En el supuesto (ii), la Oferta Basic concretada quedará sin efecto y el Vendedor podrá republicar el activo sin un nuevo cargo, conforme al numeral 6.4.g del Título IV.
+
+**c.**  Cuando una Oferta En Vivo sea interrumpida por una falla técnica, conforme al supuesto (iii), VMC SUBASTAS podrá reprogramar el proceso y limitar la participación a los Usuarios que se encontraban conectados a la sala al momento de la interrupción.
+
+Asimismo, podrá reconocer los bids válidos registrados hasta ese momento y reanudar el proceso desde el último bid válido, siempre que sea posible garantizar la integridad y transparencia de la subasta.
+
+Si el Vendedor decide no continuar con la oferta, se liberarán las Consignaciones correspondientes, conforme a las presentes Condiciones y Términos.
+
+#### 11.4. Publicación de Oferta Basic
+
+**a.**  La Oferta Basic está dirigida a Usuarios Basic que deseen publicar vehículos, tecnología, electrodomésticos o productos de línea blanca bajo la modalidad Negociable.
+
+Al publicar su oferta, el Vendedor se compromete a permitir que el Ganador visite e inspeccione el bien para verificar su estado y condiciones antes de efectuar el pago, sin negarse ni condicionar dicha verificación.
+
+Por razones de seguridad, la compraventa deberá cumplir con las siguientes condiciones:
+
+- Vehículos: El pago se realizará exclusivamente mediante cheque de gerencia, entregado en la notaría acordada por las partes, después de la visita e inspección del vehículo.
+- Tecnología, electrodomésticos y línea blanca: El pago se realizará contra entrega, después de verificar físicamente el estado y funcionamiento del bien.
+
+Está prohibida la publicación de bienes de procedencia ilícita, así como de celulares u otros equipos terminales móviles con IMEI reportado como sustraído, perdido, bloqueado o alterado.
+
+El incumplimiento de estas obligaciones dará lugar a las medidas previstas en las presentes Condiciones y Términos, conforme a los procedimientos aplicables.
+
+**b.**  Los cargos correspondientes a esta modalidad serán informados de manera desagregada antes de confirmar cada operación, conforme a las siguientes condiciones:
+
+**i.**  Fee por publicación: Cargo que asume el Vendedor al publicar su oferta en el Marketplace. El importe será de 25 SubasCoins para vehículos y de 10 SubasCoins para tecnología, electrodomésticos y línea blanca.
+
+ii. Consignación: Para enviar Propuestas, el Comprador deberá contar con los fondos necesarios y realizar la Consignación correspondiente, cuyo importe podrá variar según las condiciones de la oferta. Este importe quedará temporalmente retenido en su Billetera, sin constituir un cobro.
+
+Cuando la Oferta se concrete a su favor, se aplicará al pago del Fee de activación correspondiente y se liberará cualquier saldo restante. Los Usuarios habilitados para participar sin Consignación deberán mantener los fondos disponibles y no retenidos exigidos para participar, conforme a las condiciones de esta modalidad.
+
+iii. Fee de activación: Cargo que asume el Ganador al concretarse la Oferta, equivalente a 50 SubasCoins para vehículos y 10 SubasCoins para tecnología, electrodomésticos y línea blanca. Este importe se cubrirá con la Consignación retenida o mediante el débito de los SubasCoins disponibles, según corresponda. En la opción Gana Ya, el Fee se cobrará al aceptar el valor establecido.
+
+**c.**  Cuando el Usuario utilice un medio de pago sujeto al cobro del Fee por uso de pasarela, se aplicará un cargo adicional equivalente al 3.9% del valor de los SubasCoins adquiridos. Este cargo será informado de manera clara y desagregada antes de confirmar la compra, para que el Usuario conozca el importe total a pagar y decida si desea continuar con la operación.
+
+**d.**  El servicio de VMC SUBASTAS en la modalidad Oferta Basic comprende la publicación del activo, la gestión y el registro de las propuestas recibidas, la confirmación de la Oferta concretada y la activación del SubasChat, mediante el cual el Comprador y el Vendedor podrán comunicarse directamente.
+
+La etapa de intermediación destinada a concretar la Oferta finaliza con la activación del SubasChat. Desde ese momento, el Comprador y el Vendedor serán responsables de coordinar directamente la inspección física, el pago, y en vehículos, los trámites notariales, la transferencia de propiedad y la entrega o recojo del activo, respetando las condiciones de seguridad establecidas por la plataforma, sin perjuicio de las obligaciones posteriores de VMC SUBASTAS respecto de sus servicios propios. Esto no extingue el derecho de permanencia de la publicación del Vendedor ni las obligaciones posteriores de VMC SUBASTAS sobre el funcionamiento y la seguridad del chat, la atención de reclamos y la conservación de la información conforme a estas Condiciones y Términos.
+
+**e.**  Devolución de Fees de publicación y/o activación
+
+VMC SUBASTAS realizará la devolución de los Fees cobrados en los siguientes casos:
+
+**i.**  Devolución del Fee de activación al Comprador:
+
+- Cuando, por una falla atribuible a VMC SUBASTAS, no se active el Chat de coordinación después de concretarse una Oferta Basic.
+- Cuando se haya realizado un cobro incorrecto o indebido.
+- Cuando el Vendedor incumpla sus responsabilidades, desista de la operación, no responda dentro del plazo establecido, no pueda vender el activo o no cumpla las condiciones acordadas.
+- Cuando la operación no pueda continuar por causas justificadas y ajenas a la responsabilidad del Comprador, siempre que el Vendedor se encuentre exento de responsabilidad por caso fortuito, fuerza mayor u otra causa debidamente acreditada.
+- Cuando la operación no pueda continuar por una falla atribuible a VMC SUBASTAS.
+
+ii. Devolución del Fee por publicación al Vendedor:
+
+- Cuando VMC SUBASTAS retire la publicación por causas que no sean responsabilidad del Vendedor.
+- Cuando se haya realizado un cobro incorrecto o indebido.
+- Cuando la operación no pueda continuar por una falla atribuible a VMC SUBASTAS.
+
+Las devoluciones se realizarán en SubasCoins, que serán acreditados en la Billetera digital del Usuario, sin perjuicio de los derechos de devolución que correspondan conforme a la normativa aplicable.
+
+#### 11.5. Valorizador de Activo Vehicular (AVT) y Garaje
+
+**a.**  El Valorizador de Activo Vehicular (AVT) es una herramienta gratuita que genera una valorización referencial del vehículo, expresada como rango estimado en US$ e identificada con la etiqueta "Valorización referencial AVT".
+
+**b.**  Junto a cada valorización se informan, de forma visible, las fuentes utilizadas (el motor de valorización propio de SUBASTOP S.A.C., que utiliza información de mercado propietaria) y la fecha de cálculo. La valorización corresponde a la marca, modelo y año informados y no considera el estado particular, el kilometraje, los siniestros, los accesorios ni la situación legal o registral del vehículo concreto, salvo que se indique expresamente.
+
+**c.**  Es una estimación referencial. No constituye tasación, peritaje ni valuación oficial, ni garantía de precio de venta o reventa, ni declaración sobre el estado, funcionamiento o situación legal del vehículo, ni reemplaza la inspección del activo o la información del Vendedor. No es Precio Base, Precio Reserva ni valor Gana Ya.
+
+**d.**  No obliga al Vendedor a aceptar ni al comprador a ofertar un monto. El Valor de compra se determina libremente entre las partes conforme al proceso de la oferta.
+
+**e.**  El uso del AVT no tiene costo ni consume SubasCoins.
+
+**f.**  VMC Subastas, calcula la valorización con diligencia, con metodología consistente y datos que razonablemente considere confiables, y la presenta de forma veraz, clara y no engañosa, sin usarla para inducir a error sobre el precio o las condiciones de la oferta. Las comparaciones porcentuales respecto de la valorización (por ejemplo "X% debajo") solo se muestran cuando están sustentadas. VMC SUBASTAS conserva el sustento de cada valorización publicada. Esto no excluye su responsabilidad por dolo o culpa.
+
+**g.**  Si se detecta un error material en una valorización, VMC SUBASTAS la corrige o la retira con prontitud e informa la corrección en el detalle de la oferta.
+
+**h.**  El Garaje es el espacio de la Cuenta donde el Usuario puede gestionar su información personal, administrar los fondos de su Billetera, consultar su historial de transacciones y guardar los vehículos y demás bienes de las categorías de Oferta Basic que desee publicar en el Marketplace.
+
+Desde el Garaje, el Usuario podrá gestionar la publicación de dichos bienes. El servicio de Valorización Referencial (AVT) estará disponible únicamente para vehículos.
+
+Antes de confirmar una publicación, el Vendedor podrá revisar y corregir la información precargada desde su Garaje, siendo responsable de su veracidad y exactitud conforme a las presentes Condiciones y Términos.
+
+**i.**  El AVT permite al Usuario seguir la valorización referencial de su vehículo durante el tiempo que lo mantenga en su Garaje. Si desea dejar de seguirlo, solicita su retiro y el registro se elimina. Al vender el vehículo, el seguimiento termina con la venta. Toda valorización se presenta siempre con la etiqueta “Valorización referencial AVT” y con el carácter referencial del literal c.
 
 ## V. INFRACCIONES Y MEDIDAS CORRECTIVAS
 
@@ -633,19 +977,23 @@ Todo usuario reconoce y acepta que las condiciones y términos del servicio son 
 
 **a.**  Se aplicarán las medidas correctivas correspondientes de manera independiente por cada incumplimiento de responsabilidades que el usuario incurra en el Marketplace.
 
-**b.**  La imposición de medidas correctivas contra los usuarios nunca da lugar a algún tipo de indemnización y/o resarcimiento por parte de VMC Subastas.
+**b.**  La imposición de medidas correctivas contra los usuarios nunca da lugar a algún tipo de indemnización y/o resarcimiento por parte de VMC Subastas. Respecto de las medidas aplicadas a la Oferta Basic, lo anterior no excluye ni limita la responsabilidad que corresponda a VMC SUBASTAS por medidas sin sustento o por error imputable a ella, ni por dolo o culpa, ni los derechos del Usuario reconocidos por la Ley N° 29571.
 
 **c.**  Según la gravedad de la infracción, se podrán aplicar diferentes tipos de medidas correctivas. las cuales podrán ser sanciones, penalidades, restricciones y/o inhabilitaciones que limiten la capacidad de usar los servicios del Marketplace.
 
 ### 2. Respecto a las infracciones en la creación de una cuenta
 
-**a.**  En el caso de que se verifique la inexactitud o falsedad de los datos personales y/o sea imposible de verificar por causas imputables al usuario, y éste incumpla con remitir la documentación adicional solicitada por VMC SUBASTAS, se inhabilitará su cuenta y en caso la cuenta tenga fondos, se procederá con la penalización respectiva [SA1.1]de la totalidad de los mismos.
+En caso de que se verifique la inexactitud o falsedad de los datos personales, o si estos resultan imposibles de validar por causas atribuibles al Usuario, VMC SUBASTAS podrá inhabilitar la cuenta, sin perjuicio de las acciones legales procedentes.
+
+Tras aplicar la medida, se enviará una notificación al Usuario solicitando la subsanación o el sustento de su información. El Usuario dispondrá de un plazo de trescientos sesenta y cinco (365) días calendario, contados desde la notificación de inhabilitación, para enviar los sustentos y solicitar la corrección de su registro al correo [email protected].
+
+Vencido dicho plazo sin que el Usuario presente una solicitud o establezca comunicación con VMC SUBASTAS, se podrá configurar el supuesto de abandono de cuenta, quedando los fondos disponibles en su Billetera digital sujetos a la penalización por abandono y al procedimiento previsto en el Título V, numeral 6, conforme a la normativa aplicable.
 
 ### 3. Respecto al incumplimiento de las responsabilidades que asume un usuario al consignar
 
 **a.**  Se aplicará una sanción equivalente a la pérdida de 15 Puntos VMC.
 
-**b.**  Su consignación será devuelta en SubasCoins a las 23:59:59 horas del día en que fue registrado el incumplimiento.
+**b.**  Su consignación será devuelta en SubasCoins a las 23:59:59 horas del día en que fue registrado el incumplimiento. En la Oferta Basic, la liberación de Consignaciones y las consecuencias de incumplir sus responsabilidades se rigen por los numerales 6.4 y 6.5 del Título IV y V.4.g y V.7; no se aplica a esa modalidad la devolución por horario de este literal.
 
 ### 4. Respecto al incumplimiento de las responsabilidades como ganador habilitado
 
@@ -660,19 +1008,41 @@ Todo usuario reconoce y acepta que las condiciones y términos del servicio son 
 - Temporalmente, durante (21) días calendario, al tercer incumplimiento.
 - Permanentemente, al cuarto incumplimiento.
 
-**d.** Su cuenta permanecerá inhabilitada siempre que mantenga una deuda pendiente en el Marketplace.
+**d.**  Su cuenta permanecerá inhabilitada siempre que mantenga una deuda pendiente en el Marketplace.
 
-**e.** En caso de inhabilitación permanente de cuenta, SUBASTOP podrá aplicar el saldo disponible en billetera al pago de deudas, penalidades y/o cargos generados. De existir saldo remanente tras la liquidación de dichos conceptos, el Usuario podrá solicitar su devolución en un plazo de treinta (30) días calendario desde la notificación de inhabilitación, mediante solicitud escrita a [email protected]. Vencido dicho plazo sin solicitud, el saldo remanente quedará en custodia por un período adicional de doce (12) meses, transcurridos los cuales el saldo quedará en condición de abandono.
+**e.**  En caso de inhabilitación permanente de una cuenta, VMC SUBASTAS podrá aplicar los fondos disponibles en la Billetera digital al pago de deudas, penalidades y cargos válidos, exigibles y debidamente sustentados, conforme a las presentes Condiciones y Términos y a la normativa aplicable. De existir fondos remanentes después de efectuar las compensaciones correspondientes, estos quedarán sujetos al procedimiento de liquidación, custodia, devolución y, cuando corresponda, penalización por abandono de cuenta, establecido en el Título V, numeral 6.
 
-**f.** Será restringido a participar en las ofertas de un vendedor a solicitud expresa de este.
+**f.**  Será restringido a participar en las ofertas de un vendedor a solicitud expresa de este.
+
+**g.**  Al Ganador de una Oferta Basic que incumpla después de la Oferta concretada se le aplican los literales V.4.a y V.4.c, en los términos del numeral 6.4.g, pérdida del Fee de activación y 75 Puntos VMC, con inhabilitación escalonada. No se aplica el literal V.4.b a la Oferta Basic.
 
 ### 5. Respecto a su comportamiento en plataforma
 
 **a.**  Su cuenta será inhabilitada permanentemente de verificarse que el usuario ha utilizado lenguaje ofensivo, incurra en actos de violencia, atente contra la dignidad, honor o pudor y/o la reputación de VMC SUBASTAS o alguno de sus representantes legales en cualquier medio.
 
-### 6. Respecto a cuentas inhabilitadas de manera permanente
+### 6. Respecto al tratamiento de fondos remanentes y la penalización por abandono de cuenta
 
-**a.**  Toda cuenta que esté inhabilitada de manera permanente y mantenga fondos en billetera (saldo o SubasCoins) quedará sujeta al protocolo de liquidación, compensación y custodia previsto. Los SubasCoins podrán ser compensados contra deudas, penalidades y/o cargos generados, los fondos remanentes permanecerán en custodia por un período adicional de doce (12) meses. Transcurridos los cuales el saldo quedará en condición de abandono.
+**a.**  Toda cuenta declarada en abandono o inhabilitada de manera permanente que mantenga fondos en su Billetera digital estará sujeta a la liquidación, compensación y custodia previstas en este numeral. VMC SUBASTAS únicamente podrá compensar deudas, cargos y penalidades válidos, exigibles y debidamente sustentados, registrando cada concepto y el fondo remanente en el historial del Usuario.
+
+**b.**  El Usuario podrá solicitar la devolución de los fondos remanentes a [email protected]. Para cuentas inhabilitadas permanentemente, dispondrá de trescientos sesenta y cinco (365) días calendario desde la notificación de inhabilitación para solicitar la devolución o comunicarse con VMC SUBASTAS. Los demás supuestos de abandono se regirán por sus plazos específicos, incluido el procedimiento de IV.1.2. Las devoluciones estarán sujetas a la verificación de identidad y titularidad y a las condiciones del Título IV, numeral 2, sin perjuicio de la normativa aplicable.
+
+**c.**  Vencido el plazo que corresponda y cumplidas las comunicaciones exigibles, VMC SUBASTAS podrá evaluar la aplicación de la penalización por abandono conforme a las presentes Condiciones y Términos y a la normativa aplicable. Toda penalización deberá estar debidamente sustentada, identificada y registrada. Los fondos remanentes seguirán sujetos a las reglas de custodia y devolución aplicables.
+
+### 7. Respecto al incumplimiento del Vendedor en la Oferta Basic
+
+**a.**  Las medidas aplicables al Vendedor de una Oferta Basic que incumpla después de la Oferta concretada son las del numeral 6.4.h, incluida la inhabilitación escalonada de V.4.c.
+
+**b.**  Constituye falta grave solicitar, inducir o recibir pagos que incumplan las condiciones establecidas para la compraventa, así como negarse a permitir la visita, inspección o verificación física del bien por parte del Ganador.
+
+Estas infracciones comprenden:
+
+- Vehículos: Solicitar o recibir pagos por medios distintos del cheque de gerencia o antes de la inspección del vehículo.
+- Tecnología, electrodomésticos y línea blanca: Solicitar o recibir pagos antes de la entrega y verificación física del bien.
+- Todas las categorías: Impedir o condicionar la visita, inspección o verificación física del bien, aun cuando el Comprador no haya efectuado ningún pago.
+
+Estas conductas darán lugar a la inhabilitación permanente y baja definitiva de la cuenta del Vendedor, previa evaluación de los hechos, comunicación de la infracción y oportunidad de presentar sus descargos.
+
+Esta sanción se aplicará independientemente del régimen de inhabilitación escalonada previsto para otros incumplimientos de Oferta Basic y no extinguirá las obligaciones pendientes ni los derechos que correspondan al Usuario sobre los fondos remanentes de su Billetera.
 
 ## VI. POLÍTICA DE PREVENCIÓN DE FRAUDE
 
@@ -696,7 +1066,7 @@ Se considerará como comportamientos fraudulentos los siguientes casos:
 
 **e.**  Como vendedor, participar en sus ofertas.
 
-**f.**  Tratar de negociar o recurrir directamente al vendedor. 
+**f.**  Tratar de negociar o recurrir directamente al vendedor. No constituye infracción negociar con el Vendedor dentro de una Oferta Basic conforme al numeral 6.4 del Título IV, ni comunicarse por el Chat de coordinación conforme al numeral 6.5. Se mantienen las prohibiciones de eludir cargos, suplantar identidades y usar información de la contraparte para fines ajenos a la operación.
 
 **g.**  Intentar interrumpir el flujo normal de la participación y/o negociación en una oferta.
 
@@ -718,17 +1088,17 @@ Se considerará como comportamientos fraudulentos los siguientes casos:
 
 **p.**  Suplantar a otra persona o entidad, incluyendo un empleado, representante o agente de VMC SUBASTAS, o que implique una falsa declaración o que de cualquier manera tergiverse la relación del Usuario con una persona o con una entidad.
 
-**q.**  Incluir su información personal o de identificación de otra persona, sin el consentimiento expreso de la persona mencionada. Sea falso, engañoso, de una falsa apariencia, tramposo, engañe respecto de la información o que constituya una forma de "atracción y luego se modifique lo ofrecido "Constituye o contiene "marketing afiliado", un "código de referencia a enlace", "mail basura", "spam", "cadenas de cartas", "esquemas de pirámides" o publicidad comercial sin solicitar.
+**q.**  Incluir información personal o identificatoria de terceros sin autorización; difundir contenido falso, fraudulento o engañoso, incluidas ofertas señuelo; o transmitir spam, cadenas de mensajes, esquemas piramidales, publicidad comercial no autorizada o enlaces de afiliación prohibidos. En el Chat de coordinación de Oferta Basic se aplican las reglas especiales del Título IV, numeral 6.5.
 
-**r.**  Constituye un activo que contenga cualquier forma de publicidad o promoción.
+**r.**  Publicar activos cuya descripción, imágenes o contenido incorporen publicidad o promoción no autorizada por VMC SUBASTAS.
 
-**s.**  Incluir enlaces a servicios comerciales o a sitios en la Web, salvo lo específicamente permitido por VMC SUBASTAS.
+**s.**  Incluir enlaces a servicios comerciales o a sitios en la Web, salvo lo específicamente permitido por VMC SUBASTAS. En el Chat de coordinación de Basic, este literal se aplica conforme a los literales c, d e i del numeral 6.5 del Título IV.
 
 **t.**  Publicitar servicios ilícitos o la venta de artículos cuya venta se encuentra prohibida o restringida por la ley aplicable según el caso.
 
 **u.**  Interrumpir el flujo normal de la participación y/o negociación en una oferta, que de alguna forma afecta en forma negativa la capacidad de los usuarios para utilizar el servicio.
 
-**v.**  Tratar de agregar a su oferta direcciones de email o números de teléfono.
+**v.**  Tratar de agregar a su oferta direcciones de email o números de teléfono. Este literal se refiere a la oferta pública. La comunicación privada del Chat de coordinación de Basic se rige por el numeral 6.5 del Título IV y, en particular, por las restricciones y excepciones de su literal i.
 
 **w.**  Que utilice de cualquier manera la marca VMC SUBASTAS o encabezados falsos o que de otra forma manipula los identificadores a fin de ocultar el origen del Contenido transmitido a través del Servicio.
 
@@ -746,11 +1116,11 @@ Se considerará como comportamientos fraudulentos los siguientes casos:
 
 ### 4. Respecto a las medidas para la prevención de Fraude
 
-**a.**  Todo usuario reconoce y acepta que VMC Subastas podrá monitorear su actividad en el Marketplace y, cuando considere necesario, implementará cualquier medida para prevenir posibles fraudes y garantizar la continuidad del servicio, sin previo aviso.
+**a.**  Todo usuario reconoce y acepta que VMC Subastas podrá monitorear su actividad en el Marketplace y, cuando considere necesario, implementará cualquier medida para prevenir posibles fraudes y garantizar la continuidad del servicio, sin previo aviso. El acceso al historial del Chat de coordinación de Basic se realiza únicamente en los supuestos, para las finalidades y con los límites y registro previstos en el numeral 6.5.e del Título IV; esta facultad no autoriza su revisión rutinaria.
 
-**b.**  Cuando sea necesario, se procederá a auditar los documentos que tenga a su alcance para determinar posibles incumplimientos, esto incluye comunicaciones con VMC SUBASTAS o cualquiera de los vendedores del Marketplace.
+**b.**  Cuando sea necesario, se procederá a auditar los documentos que tenga a su alcance para determinar posibles incumplimientos, esto incluye comunicaciones con VMC SUBASTAS o cualquiera de los vendedores del Marketplace. Para el acceso al historial del Chat de coordinación de Basic se aplica la salvedad del literal a precedente.
 
-**c.**  Mientras una cuenta se encuentre en proceso de auditoría por indicios razonables de fraude, suplantación, colusión, incumplimiento contractual, riesgo operativo o afectación a terceros, VMC SUBASTAS podrá suspender temporalmente determinadas funcionalidades o la cuenta completa, en la medida estrictamente necesaria para preservar la seguridad e integridad del Marketplace. 
+**c.**  Mientras una cuenta se encuentre en proceso de auditoría por indicios razonables de fraude, suplantación, colusión, incumplimiento contractual, riesgo operativo o afectación a terceros, VMC SUBASTAS podrá suspender temporalmente determinadas funcionalidades o la cuenta completa, en la medida estrictamente necesaria para preservar la seguridad e integridad del Marketplace.
 
 **d.**  VMC Subastas comunicará al usuario, cuando las circunstancias lo permitan, los hallazgos del proceso de auditoría relacionados con su cuenta, así como las observaciones identificadas y medidas adoptadas, incluyendo suspensiones, restricciones, bloqueos, requerimientos de información o cualquier otra acción que resulte necesaria para la prevención de fraude, la mitigación de riesgos y la protección de la integridad del Marketplace.
 
@@ -758,17 +1128,17 @@ Se considerará como comportamientos fraudulentos los siguientes casos:
 
 ## VII. ASPECTOS TÉCNICOS PARA EL DESARROLLO DEL SERVICIO
 
-Todo usuario reconoce y acepta que VMC SUBASTAS no garantiza la continuidad ininterrumpida del acceso a la plataforma o sistemas técnicos asociados, por factores ajenos a su control razonable, relacionados al uso de diferentes dispositivos, navegadores, conexiones a internet, localización geográfica, apagones, cortes en la red, entre otros.
+Todo usuario reconoce y acepta que VMC SUBASTAS no garantiza la continuidad ininterrumpida del acceso a la plataforma o sistemas técnicos asociados, por factores ajenos a su control razonable, relacionados al uso de diferentes dispositivos, navegadores, conexiones a internet, localización geográfica, apagones, cortes en la red, entre otros. Respecto de Basic, su Chat de coordinación y el AVT, ninguna exclusión de este Título limita la responsabilidad de VMC SUBASTAS por los servicios que presta directamente ni por dolo o culpa. Los requisitos técnicos exigibles a esas funciones son los aplicables a la función efectivamente utilizada.
 
 ### 1. Respecto a los requisitos Técnicos
 
 **a.**  Deberá acceder al Marketplace usando dispositivos con las siguientes consideraciones:
 
 - Sistema operativo Windows 10 o MacOS 10 o superior para Computadores
-- Sistema operativo Android 7.0 o iOS 9.0 o superior en Dispositivos Móviles
+- Sistema operativo Android 9.0 o iOS 14.0 o superior en Dispositivos Móviles
 - Memoria RAM de 3Gb o superior para Dispositivos Móviles
 - Memoria RAM de 4Gb o superior para Computadores
-- Conexión estable a Internet de Banda Ancha fija o inalámbrica 4G LTE con una velocidad de 10Mbps o superior
+- Conexión estable a Internet de Banda Ancha fija o inalámbrica 4G LTE con una velocidad mínima de 20Mbps o superior
 - Usar los siguientes navegadores: Safari, Mozilla Firefox, Edge o Chrome actualizados a la última versión disponible
 - Cámara integrada o periférico de entrada de video con una resolución de 5Mpx o superior
 - Micrófono integrado o periférico de entrada de audio
@@ -784,7 +1154,7 @@ Todo usuario reconoce y acepta que VMC SUBASTAS no garantiza la continuidad inin
 
 **a.**  El sistema puede eventualmente estar sin disponibilidad debido a las fallas técnicas, o por cualquier otra circunstancia ajena a VMC SUBASTAS, en cuyo caso se intentará restablecer el sistema con la mayor celeridad posible, sin que por ello genere una responsabilidad de VMC SUBASTAS.
 
-**b.**  VMC SUBASTAS bajo ningún motivo asegura ni garantiza el acceso, o la prestación continua e ininterrumpida de sus servicios a los participantes cuyos equipos y/o conexión a internet incumplan con los requisitos técnicos establecidos en el Título VII, Numeral 1.
+**b.**  VMC SUBASTAS bajo ningún motivo asegura ni garantiza el acceso, o la prestación continua e ininterrumpida de sus servicios a los participantes cuyos equipos y/o conexión a internet incumplan con los requisitos técnicos establecidos en el Título VII, Numeral 1. En las funciones Basic y AVT, esta exclusión se limita a interrupciones o fallas causadas exclusivamente por el incumplimiento de los requisitos técnicos aplicables por parte del Usuario; no excluye ni limita la responsabilidad de VMC SUBASTAS por dolo o culpa.
 
 **c.**  VMC SUBASTAS no garantiza la continuidad ininterrumpida del acceso a la plataforma o sistemas técnicos asociados, por factores ajenos a su control razonable, relacionados al uso de diferentes dispositivos, navegadores, conexiones a internet, localización geográfica, apagones, cortes en la red, entre otros.
 
@@ -796,32 +1166,37 @@ Todo usuario reconoce y acepta que VMC SUBASTAS no garantiza la continuidad inin
 
 Todo usuario reconoce y acepta que el presente documento tiene naturaleza contractual. Son Condiciones y Términos que aceptan quienes libremente deseen utilizar los servicios brindados en el Marketplace. En caso de decidir dejar de usar los servicios puede hacerlo en cualquier momento.
 
-**a.**  El usuario reconoce que VMC SUBASTAS puede poner límites respecto al uso del servicio, con inclusión, entre otras cosas, de la cantidad máxima de días que el contenido será retenido por el servicio, la cantidad de ofertas, los mensajes de email, o de todo otro contenido que se puede transmitir o almacenar a través de sus servicios, y la frecuencia con la cual el usuario puede acceder al servicio.
+**a.**  El usuario reconoce que VMC SUBASTAS puede poner límites respecto al uso del servicio, con inclusión, entre otras cosas, de la cantidad máxima de días que el contenido será retenido por el servicio, la cantidad de ofertas, los mensajes de email, o de todo otro contenido que se puede transmitir o almacenar a través de sus servicios, y la frecuencia con la cual el usuario puede acceder al servicio. La conservación de los mensajes del Chat de coordinación de Basic se rige exclusivamente por el numeral 6.5.f del Título IV, que prevalece sobre los límites generales de este literal.
 
-**b.**  VMC SUBASTAS no asume responsabilidad directa por la eliminación o el fracaso en el almacenamiento de contenido conservado o transmitido a través del servicio, salvo que dicha pérdida sea atribuible a dolo o culpa inexcusable de VMC SUBASTAS.
+**b.**  VMC SUBASTAS no asume responsabilidad directa por la eliminación o el fracaso en el almacenamiento de contenido conservado o transmitido a través del servicio, salvo que dicha pérdida sea atribuible a dolo o culpa inexcusable de VMC SUBASTAS. Respecto de Basic, su Chat de coordinación, el Garaje y el AVT, esta exclusión no alcanza a pérdidas o daños imputables a dolo o culpa de VMC SUBASTAS ni limita sus obligaciones específicas de servicio y conservación.
 
-**c.**  El usuario entiende que VMC SUBASTAS se reserva el derecho para, en todo momento, modificar o interrumpir el servicio (o una parte de este) conforme a los supuestos previstos en el Título V, con notificación razonable al Usuario. VMC SUBASTAS no asume responsabilidad directa ante el Usuario ni ante terceros por la modificación, la suspensión o la interrupción del Servicio, salvo que medie dolo o culpa inexcusable de VMC SUBASTAS.
+**c.**  El usuario entiende que VMC SUBASTAS se reserva el derecho para, en todo momento, modificar o interrumpir el servicio (o una parte de este) conforme a los supuestos previstos en el Título V, con notificación razonable al Usuario. VMC SUBASTAS no asume responsabilidad directa ante el Usuario ni ante terceros por la modificación, la suspensión o la interrupción del Servicio, salvo que medie dolo o culpa inexcusable de VMC SUBASTAS. Respecto de Basic, su Chat de coordinación, el Garaje y el AVT, esta exclusión no alcanza a pérdidas o daños imputables a dolo o culpa de VMC SUBASTAS ni limita sus obligaciones específicas de servicio y conservación.
 
-**d.**  El usuario entiende que VMC SUBASTAS se reserva el derecho para, en todo momento, modificar o interrumpir el servicio (o una parte de este) conforme a los supuestos previstos en el Título V, con notificación razonable al Usuario. VMC SUBASTAS no asume responsabilidad directa ante el Usuario ni ante terceros por la modificación, la suspensión o la interrupción del Servicio, salvo que medie dolo o culpa inexcusable de VMC SUBASTAS.
+**d.**  Asimismo, VMC SUBASTAS podrá quitar o descartar contenido dentro del Marketplace digital conforme a los supuestos previstos en el Título V de las presentes Condiciones y Términos. El usuario reconoce que VMC SUBASTAS podrá cancelar el acceso al servicio en los casos expresamente previstos en estas Condiciones y Términos, sin que ello genere responsabilidad directa, salvo los derechos reconocidos al usuario por la Ley N° 29571.
 
-**e.**  Asimismo, VMC SUBASTAS podrá quitar o descartar contenido dentro del Marketplace digital conforme a los supuestos previstos en el Título V de las presentes Condiciones y Términos. El usuario reconoce que VMC SUBASTAS podrá cancelar el acceso al servicio en los casos expresamente previstos en estas Condiciones y Términos, sin que ello genere responsabilidad directa, salvo los derechos reconocidos al usuario por la Ley N° 29571.
+**e.**  Además, el usuario conviene dejar de usar el servicio luego de las medidas correctivas por parte de VMC SUBASTAS.
 
-**f.**  Además, el usuario conviene dejar de usar el servicio luego de las medidas correctivas por parte de VMC SUBASTAS.
+**f.**  En caso de conductas fraudulentas, uso indebido del Marketplace o incumplimientos que ocasionen daños a VMC SUBASTAS o a terceros, el Usuario será responsable por los daños y perjuicios efectivamente ocasionados, debidamente acreditados y que legalmente le sean imputables, conforme a la normativa aplicable.
 
-**g.**  En caso de conductas fraudulentas o que causen daño comprobable a VMC SUBASTAS o a terceros, el usuario responderá por los daños efectivos que pueda acreditar VMC SUBASTAS conforme a la normativa aplicable. Las conductas que generan esta responsabilidad incluyen, entre otras, las siguientes:
+Estas conductas comprenden, entre otras:
 
-- Imita a otra persona o entidad
-- Hace una falsa declaración sobre los servicios prestados
-- Hace una falsa representación de su afiliación con una persona o entidad; que incluye información personal o de identificación de otra persona sin el consentimiento expreso de esta última, el usuario conviene en que a su entera discreción VMC SUBASTAS puede divulgar la víctima la información de identificación del usuario, y si VMC SUBASTAS inicia una acción contra el usuario ante la justicia, el usuario pagará a VMC SUBASTAS la suma de US$ 1000.00 (mil dólares americanos) por cada oferta que intente publicar en el sitio.
-- Si VMC SUBASTAS establece límites en la frecuencia con que el Usuario puede acceder al servicio, o bien cancela el acceso al servicio o el uso del servicio al usuario, éste conviene en pagar a VMC SUBASTAS la suma de US$ 100.00 (cien dólares americanos) por cada oferta en que el usuario accede a VMC SUBASTAS superando dicho límite, el monto que sea superior.
+- Suplantar la identidad de otra persona o entidad.
+- Proporcionar información falsa o engañosa sobre su identidad, afiliación o relación con VMC SUBASTAS o con terceros.
+- Utilizar o divulgar datos personales de terceros sin autorización o sin una base legal que lo permita.
+- Acceder o intentar acceder al Marketplace mediante mecanismos destinados a eludir restricciones, suspensiones, inhabilitaciones o límites de uso establecidos conforme a las presentes Condiciones y Términos.
+- Utilizar cuentas propias o de terceros para realizar actividades fraudulentas, eludir medidas correctivas o perjudicar el funcionamiento del Marketplace.
 
-**h.**  De todas maneras, el usuario conviene en pagar a VMC SUBASTAS por daños y perjuicios efectivos sufridos por ésta hasta el punto en que dichos daños y perjuicios reales se pueden calcular en forma razonable.
+Ante estas conductas, VMC SUBASTAS podrá adoptar las medidas correctivas previstas en las presentes Condiciones y Términos, previa evaluación de los hechos y conforme al procedimiento aplicable, sin perjuicio de las acciones legales que correspondan para reclamar los daños efectivamente acreditados.
 
-**i.**  Al publicar ofertas en VMC SUBASTAS, el usuario entiende y está de acuerdo en que las ofertas y contenidos son públicos y accesibles por cualquier tercero, y que también pueden aparecer en resultados de búsquedas mostradas por buscadores de Internet (tales como Google y otros buscadores) y en el caché de dichos buscadores, en feeds y redes sociales y que es responsabilidad exclusiva de cada uno de esos buscadores, sitios de Internet y recursos en formato RSS el mantener actualizado el contenido de sus resultados o el darlo de baja del índice del buscador o de la memoria caché sin que la empresa tenga posibilidad alguna de influenciar en el buscador para que se corrija o de baja dicho anuncio o contenido.
+La comunicación de datos personales a terceros se realizará únicamente cuando exista una base legal que lo permita y conforme a la Política de Privacidad y la normativa de protección de datos personales aplicable.
+
+**g.**  Al publicar una oferta en VMC SUBASTAS, el Usuario reconoce y acepta que su contenido será público y podrá ser visualizado por terceros, así como aparecer en buscadores de Internet, redes sociales y otros sitios web.
+
+Asimismo, comprende que, aun cuando una publicación sea modificada o retirada de la plataforma, su contenido podría permanecer temporalmente disponible en los resultados de búsqueda o en las copias almacenadas por dichos servicios, cuya actualización o eliminación depende de sus respectivos administradores.
 
 ## IX. ATENCIÓN DE RECLAMOS Y QUEJAS
 
-Todo usuario reconoce y acepta que VMC SUBASTAS presta servicios exclusivamente a través de su Marketplace www.vmcsubastas.com, los reclamos y las quejas serán formulados y/o atendidos exclusivamente en forma virtual. Todo reclamo deberá ser realizado a través del libro de reclamaciones.
+Todo usuario reconoce y acepta que VMC SUBASTAS presta servicios exclusivamente a través de su Marketplace www.vmcsubastas.com, los reclamos y las quejas serán formulados y/o atendidos exclusivamente en forma virtual. Todo reclamo deberá ser realizado a través del libro de reclamaciones. La Disputa interna de una Oferta Basic es un procedimiento distinto, regulado en el numeral 6.4.j del Título IV. No sustituye al Libro de Reclamaciones ni exige agotarlo para acudir al Libro o a la autoridad.
 
 **a.**  Mediante el correo [email protected], se podrán adjuntar sustentos probatorios, como imágenes y/o videos con información completa y legible donde se pueda apreciar a cabalidad información que permitan identificar la identidad del usuario, la oferta a través de su código de oferta o número de placa, la fecha y la hora del dispositivo del usuario al momento de realizar la captura de la imagen o video y que pueda apreciar con claridad la dirección web de la plataforma.
 
@@ -829,26 +1204,34 @@ Todo usuario reconoce y acepta que VMC SUBASTAS presta servicios exclusivamente 
 
 **c.**  VMC SUBASTAS pone a disposición del Usuario el Libro de Reclamaciones virtual mediante enlace permanente y visible en la Plataforma, y se responderá los reclamos y/o quejas dentro del plazo de quince (15) días hábiles, conforme a lo dispuesto por el Art. 150°/151° de la Ley 29571 y Ley 32495.
 
+**d.**  Los reclamos y quejas sobre la Oferta Basic (Fee por publicación, Consignación, Fee de activación, Oferta concretada, Chat de coordinación, AVT) se presentan en el Libro de Reclamaciones virtual, con enlace permanente en el pie de página, y se responden en el plazo del literal c. Los reclamos sobre el activo o la compraventa perfeccionada deben dirigirse al Vendedor; VMC SUBASTAS facilita el canal (Chat de coordinación) y, cuando la ley lo exija o la autoridad lo requiera, la identificación del Vendedor. Presentar un reclamo no es requisito previo para acudir a INDECOPI.
+
 ## X. DEVOLUCIONES, REVERSOS O EXTORNOS
 
 Todo usuario reconoce y acepta que VMC SUBASTAS aplica los mecanismos de devolución, restitución y reverso de conformidad con el artículo 97° del Código de Protección y Defensa del Consumidor, Ley N° 29571. Las reglas específicas aplicables a cada tipo de operación se encuentran reguladas en las secciones correspondientes de las presentes Condiciones y Términos:
 
-**a.** Devolución de saldo en US$ en Billetera: las condiciones, plazos y restricciones aplicables se regulan en el Título IV, numeral 2.3.1 (Billetera y Transacciones).
-**b.** Devoluciones en SubasCoins: las condiciones, plazos y restricciones aplicables se regulan en el Título IV, numeral 2.2.1 (Billetera y Transacciones).
-**c.** Devolución del SubasPass: procede por error acreditado o por incumplimiento de VMC SUBASTAS en la prestación del servicio contratado, conforme a lo establecido en el Título IV, numeral 9 (SubasPass).
-**d.** Devolución por operaciones truncas o extornos según corresponda, conforme al artículo 97 de la Ley N°29571.
+**a.**  Devolución de Dólares en Billetera: las condiciones, plazos y restricciones aplicables se regulan en el Título IV, numeral 2.3.1 (Billetera y Transacciones).
+
+**b.**  Devoluciones en SubasCoins: las condiciones, plazos y restricciones aplicables se regulan en el Título IV, numeral 2.2.2 (Billetera y Transacciones).
+
+**c.**  Devolución del SubasPass: procede por error acreditado o por incumplimiento de VMC SUBASTAS en la prestación del servicio contratado, conforme a lo establecido en el Título IV, numeral 9 (SubasPass).
+
+**d.**  Devolución por operaciones truncas o extornos según corresponda, conforme al artículo 97 de la Ley N°29571.
+
+**e.**  Devoluciones de la Oferta Basic: las condiciones se regulan en el Título IV, numeral 11.4.e.
 
 ## XI. TÉRMINOS DE USO
-
-Todo usuario reconoce y acepta que los servicios del Marketplace son privados y sólo estarán disponibles para aquellas personas que sean mayores de edad y se encuentren en plena capacidad de ejercicio de sus derechos civiles, de conformidad con lo señalado en el artículo 42 del Código Civil.
 
 **a.**  La plataforma ha sido creada y desarrollada por SUBASTOP S.A.C., quien mantiene la titularidad de la misma, por lo que es el único que se encuentra autorizado para manejar el sistema. En tal sentido, ningún usuario podrá hacer uso del sistema creado para VMC SUBASTAS sin su previa autorización por escrito.
 
 **b.**  Los signos distintivos, marcas, lemas, logos, logotipos, isotipos, documentos, Condiciones y Términos, así como cualquier otro elemento de propiedad industrial o intelectual de SUBASTOP S.A.C. y VMC SUBASTAS que esté contenido en la plataforma, nunca podrá ser usado por los usuarios sin autorización previa expresa por escrito de SUBASTOP S.A.C. y VMC SUBASTAS. Cualquier incumplimiento a este deber será causal de inhabilitación permanente del usuario infractor, sin perjuicio de la indemnización por los daños y perjuicios que se hubieran generado a SUBASTOP S.A.C. y VMC SUBASTAS.
 
-**c.**  SUBASTOP S.A.C, no comparte datos de identificación personal de sus usuarios, con otros usuarios de la plataforma, o terceros, salvo en los casos expresamente autorizados por el titular de los datos, requeridos por mandato legal o necesarios para el cumplimiento de obligaciones legales, regulatorias o de seguridad, de conformidad con la Ley de Protección de Datos Personales, y su normativa complementaria.
+**c.**  SUBASTOP S.A.C, no comparte datos de identificación personal de sus usuarios, con otros usuarios de la plataforma, o terceros, salvo en los casos expresamente autorizados por el titular de los datos, requeridos por mandato legal o necesarios para el cumplimiento de obligaciones legales, regulatorias o de seguridad, de conformidad con la Ley de Protección de Datos Personales, y su normativa complementaria. En el Chat de coordinación de Basic, el C.U.U. o alias se muestra automáticamente a la contraparte, junto con los mensajes de coordinación permitidos conforme al numeral 6.5 del Título IV. Está prohibido que los Usuarios envíen o soliciten otros datos personales por ese chat (salvo el lugar de la visita e inspección o de la entrega del bien, que las partes pactan dentro del chat conforme al numeral 6.5.c del Título IV), incluso para la identificación de las partes, la emisión del cheque o la formalización ante notario. VMC SUBASTAS trata estos datos para prestar esa función, conforme a dicho numeral y a la Política de Privacidad.
 
 **d.**  El tratamiento de los datos personales proporcionados por el Usuario se rige por la Política de Privacidad de VMC SUBASTAS, disponible en http://vmcsubastas.com/politica-privacidad-general, la cual forma parte integrante de las presentes Condiciones y Términos. El tratamiento necesario para la prestación del Servicio se fundamenta en la relación contractual. Para finalidades opcionales, incluyendo comunicaciones comerciales y cesión a terceros, el Usuario otorgará su consentimiento de forma separada, expresa e informada conforme a la Política de Privacidad. El Usuario puede ejercer sus derechos ARCO (Acceso, Rectificación, Cancelación, Oposición) a través de los canales indicados en dicha Política. El derecho de oposición al marketing directo es absoluto y no requiere justificación.
-Al acceder, consultar o utilizar la plataforma, el usuario acepta cumplir los términos y condiciones establecidos en este Contrato. 
+
+Al acceder, consultar o utilizar la plataforma, el usuario acepta cumplir los términos y condiciones establecidos en este Contrato.
+
+**e.**  Para las funciones nuevas, el tratamiento de datos permite habilitar y operar el Chat de coordinación de Basic, atender Disputas, reclamos, quejas, requerimientos de autoridad y los demás supuestos de revisión del numeral 6.5.e del Título IV, con los accesos limitados y registrados y la conservación del numeral 6.5.f. Los mensajes no se utilizan para marketing ni perfilamiento. El tratamiento de datos de AVT y Garaje permite realizar las valorizaciones, guardar publicaciones en borrador de activos y publicarlos desde ese espacio. Las finalidades, plazos, destinatarios y demás información sobre estos tratamientos se informan en la Política de Privacidad.
 
 Si el usuario está en desacuerdo en quedar vinculado por los presentes términos y condiciones, deberá abstenerse de acceder y/o utilizar la plataforma.
